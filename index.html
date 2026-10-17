@@ -45,7 +45,7 @@
   "url": "https://hewtfoundation.org",
   "logo": "https://hewtfoundation.org/assets/img/logo.png",
   "foundingDate": "2012",
-  "email": "info@hewt.org",
+  "email": "info@hewtfoundation.org",
   "telephone": "+92 21 34330301",
   "address": {
     "@type": "PostalAddress",
@@ -372,8 +372,10 @@ button,input,textarea,select{font:inherit}
 
 .modal{position:fixed;inset:0;z-index:500;background:rgba(20,10,4,.92);display:none;align-items:center;justify-content:center;padding:60px 16px}
 .modal.is-open{display:flex}
+#modal-body{width:100%;display:flex;justify-content:center;align-items:center}
+.modal [hidden],.modal-prev[hidden],.modal-next[hidden]{display:none}
 .modal img{max-height:82vh;max-width:min(1100px,100%);width:auto;border-radius:12px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
-.modal .video-frame{width:min(1000px,100%);aspect-ratio:16/9}
+.modal .video-frame{width:min(1280px,100%,calc(80vh * 16 / 9));aspect-ratio:16/9;background:#000;border-radius:12px}
 .modal iframe{width:100%;height:100%;border:0;border-radius:12px}
 .modal-close,.modal-prev,.modal-next{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:50px;height:50px;border-radius:50%;cursor:pointer;display:grid;place-items:center;transition:background .2s}
 .modal-close:hover,.modal-prev:hover,.modal-next:hover{background:var(--orange);color:var(--ink)}
@@ -931,11 +933,10 @@ button,input,textarea,select{font:inherit}
       <button aria-label="Open image: shopkeeper and boy"><img src="assets/img/WHY-3.jpg" alt="A smiling shopkeeper hands sweets to a young boy across the counter of her general store" width="1024" height="692" loading="lazy"></button>
       <button aria-label="Open image: tailoring shop"><img src="assets/img/WHY-HEWT-1.jpg" alt="A woman sewing clothes at her tailoring shop, with finished garments hanging behind her" width="467" height="350" loading="lazy"></button>
       <button class="wide" aria-label="Open image: women embroidering"><img src="assets/img/EVOLVE.webp" alt="Women sitting together embroidering fabric with bright thread" width="1353" height="666" loading="lazy"></button>
-      <button aria-label="Open image: mother and child"><img src="assets/img/WHY-2.jpg" alt="A mother carrying her young daughter on her back" width="400" height="267" loading="lazy"></button>
       <button aria-label="Open image: clothing shop"><img src="assets/img/WHY-4.jpg" alt="Colourful hand-made dresses displayed on the walls of a small clothing shop" width="467" height="350" loading="lazy"></button>
-      <button class="wide" aria-label="Open image: patchwork quilt"><img src="assets/img/improve.webp" alt="A woman holds up a colourful hand-stitched patchwork quilt" width="1353" height="666" loading="lazy"></button>
       <button aria-label="Open image: woman at sewing machine"><img src="assets/img/EMPOWER.webp" alt="A woman beside her sewing machine in the mountains of northern Pakistan" width="1353" height="666" loading="lazy"></button>
-      <button aria-label="Open image: grocery shop owner"><img src="assets/img/grow.webp" alt="A young shopkeeper standing in his small grocery shop stocked with biscuits and snacks" width="1353" height="666" loading="lazy"></button>
+      <button class="wide" aria-label="Open image: patchwork quilt"><img src="assets/img/improve.webp" alt="A woman holds up a colourful hand-stitched patchwork quilt" width="1353" height="666" loading="lazy"></button>
+      <button class="wide" aria-label="Open image: grocery shop owner"><img src="assets/img/grow.webp" alt="A young shopkeeper standing in his small grocery shop stocked with biscuits and snacks" width="1353" height="666" loading="lazy"></button>
     </div>
   </div>
 </section>
@@ -1034,13 +1035,13 @@ button,input,textarea,select{font:inherit}
         <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
         <h3>Volunteer</h3>
         <p>Join our team of passionate volunteers working to bring interest-free finance to deserving families.</p>
-        <a class="btn btn--ghost" href="mailto:info@hewt.org?subject=Volunteering%20with%20HEWT">Volunteer</a>
+        <a class="btn btn--ghost" href="mailto:info@hewtfoundation.org?subject=Volunteering%20with%20HEWT">Volunteer</a>
       </article>
       <article class="involve-card reveal reveal-delay-3">
         <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg></div>
         <h3>Partner With Us</h3>
         <p>Organisations and businesses can work with HEWT to extend our impact across Pakistan and Africa.</p>
-        <a class="btn btn--ghost" href="mailto:info@hewt.org?subject=Partnership%20with%20HEWT">Get in touch</a>
+        <a class="btn btn--ghost" href="mailto:info@hewtfoundation.org?subject=Partnership%20with%20HEWT">Get in touch</a>
       </article>
     </div>
 
@@ -1073,7 +1074,7 @@ button,input,textarea,select{font:inherit}
           <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3>Office Address</h3><p>M-1, Mezzanine Floor, EOBI House (formerly Awami Markaz), Shahrah-e-Faisal Rd, Karachi, Sindh 75350</p></div></li>
           <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>Phone</h3><a href="tel:+922134330301">+92 21 34330301</a></div></li>
           <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>WhatsApp</h3><a href="https://wa.me/923314330301?text=I%20am%20Interested%20in%20HEWT%20Interest%20Free%20Loan" target="_blank" rel="noopener">+92 331 4330301</a></div></li>
-          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div><h3>Email</h3><a href="mailto:info@hewt.org">info@hewt.org</a></div></li>
+          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div><h3>Email</h3><a href="mailto:info@hewtfoundation.org">info@hewtfoundation.org</a></div></li>
           <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>Working Hours</h3><p>Monday – Friday, 09:00 AM – 05:00 PM</p></div></li>
         </ul>
         <div class="map">
@@ -1082,7 +1083,7 @@ button,input,textarea,select{font:inherit}
         </div>
       </div>
 
-      <!-- Front-end only form: on submit it opens the visitor's email app addressed to info@hewt.org.
+      <!-- Front-end only form: on submit it opens the visitor's email app addressed to info@hewtfoundation.org.
            In WordPress, replace with a Contact Form 7 / WPForms shortcode. -->
       <form class="form reveal reveal-delay-1" id="contact-form" novalidate>
         <h3 style="font-size:1.6rem">Leave your message</h3>
@@ -1154,7 +1155,7 @@ button,input,textarea,select{font:inherit}
     <div>
       <h3>Contact</h3>
       <ul class="footer-links">
-        <li><a href="mailto:info@hewt.org">info@hewt.org</a></li>
+        <li><a href="mailto:info@hewtfoundation.org">info@hewtfoundation.org</a></li>
         <li><a href="tel:+922134330301">+92 21 34330301</a></li>
         <li><a href="https://wa.me/923314330301" target="_blank" rel="noopener">WhatsApp: +92 331 4330301</a></li>
         <li>Mon – Fri, 9 AM – 5 PM</li>
@@ -1388,8 +1389,8 @@ button,input,textarea,select{font:inherit}
     if (ok.indexOf(false) > -1) { form.querySelector('.invalid input, .invalid textarea').focus(); return; }
     var subject = f.subject.value.trim() || 'Message from hewtfoundation.org';
     var bodyTxt = 'Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + (f.phone.value.trim() || '-') + '\n\n' + msg;
-    window.location.href = 'mailto:info@hewt.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyTxt);
-    status.textContent = 'Thank you, ' + name + '! Your email app should open with your message to info@hewt.org.';
+    window.location.href = 'mailto:info@hewtfoundation.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyTxt);
+    status.textContent = 'Thank you, ' + name + '! Your email app should open with your message to info@hewtfoundation.org.';
     status.classList.add('show');
     form.reset();
   });
