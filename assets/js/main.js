@@ -30,14 +30,23 @@
 
   /* ---------- Active Navigation Link Highlighting ---------- */
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
-  var currentPath = window.location.pathname.split('/').pop() || 'index.html';
-  if (currentPath === '') currentPath = 'index.html';
+
+  function normalizePath(p) {
+    if (!p) return '';
+    var pathOnly = p.split('#')[0].split('?')[0];
+    var segment = pathOnly.replace(/\/$/, '').split('/').pop() || '';
+    segment = segment.replace(/\.html$/, '');
+    if (segment === 'index') segment = '';
+    return segment;
+  }
+
+  var currentSegment = normalizePath(window.location.pathname);
 
   navLinks.forEach(function (a) {
     var href = a.getAttribute('href');
     if (!href) return;
-    var targetFile = href.split('#')[0].split('/').pop();
-    if (targetFile === currentPath || (currentPath === 'index.html' && (targetFile === '' || targetFile === 'index.html'))) {
+    var targetSegment = normalizePath(href);
+    if (targetSegment === currentSegment) {
       a.classList.add('is-active');
       a.setAttribute('aria-current', 'page');
       var parentDropdown = a.closest('.has-dropdown');
