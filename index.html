@@ -11,8 +11,8 @@
      (header.php, front-page sections, footer.php).
      ============================================================ -->
 
-<title>HEWT Foundation | Interest-Free Loans (Qarz-e-Hasna) in Pakistan</title>
-<meta name="description" content="HEWT Foundation empowers women and families through interest-free loans (Qarz-e-Hasna) to build businesses, restore dignity and achieve self-sufficiency. Founded in 2012 in Karachi, Pakistan.">
+<title>HEWT Foundation | Let’s End Poverty - One by One | Interest-Free Loans (Qarz-e-Hasna) in Pakistan</title>
+<meta name="description" content="HEWT Foundation empowers underprivileged individuals through a transparent, technology-enabled Qarz-e-Hasna (interest-free loan) program across Pakistan, promoting dignity, financial inclusion, and sustainable livelihoods. SECP Section 42 licensed.">
 <meta name="theme-color" content="#84401C">
 <link rel="canonical" href="https://hewtfoundation.org/">
 
@@ -45,19 +45,20 @@
   "url": "https://hewtfoundation.org",
   "logo": "https://hewtfoundation.org/assets/img/logo.png",
   "foundingDate": "2012",
-  "email": "info@hewtfoundation.org",
-  "telephone": "+92 21 34330301",
+  "email": "info@hewt.org",
+  "telephone": "+92 331 4330301",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "M-1, Mezzanine Floor, EOBI House (formerly Awami Markaz), Shahrah-e-Faisal Rd",
+    "streetAddress": "M-2, Mezzanine Floor, EOBI House, Awami Markaz, Shahrah-e-Faisal",
     "addressLocality": "Karachi",
     "addressRegion": "Sindh",
     "postalCode": "75350",
     "addressCountry": "PK"
   },
   "sameAs": [
+    "https://hewt.org",
     "https://www.facebook.com/hewt.org",
-    "https://twitter.com/hewt_org",
+    "https://www.instagram.com/hewtorg",
     "https://www.youtube.com/@hewtorg",
     "https://www.linkedin.com/company/hewtorg/"
   ]
@@ -65,6 +66,105 @@
 </script>
 
 <style>
+
+/* Process Steps (How We Do) */
+.process-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin:36px 0}
+.process-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 18px;display:flex;flex-direction:column;box-shadow:var(--shadow);text-align:center;transition:transform .25s,border-color .25s}
+.process-card:hover{transform:translateY(-4px);border-color:var(--orange)}
+.process-num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sand);color:var(--brown-700);font-weight:700;font-size:.85rem;margin:0 auto 12px}
+.process-card h3{font-family:var(--font-body);font-size:.95rem;font-weight:700;color:var(--brown-700);margin:0 0 10px;text-transform:uppercase;letter-spacing:.04em}
+.process-badge{display:inline-block;background:var(--sand);color:var(--brown-700);border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700;margin-bottom:10px}
+.process-card p{color:var(--muted);font-size:.88rem;line-height:1.55;margin:0}
+.process-banner{background:#fff;border:1px solid var(--line);border-left:5px solid var(--orange);border-radius:var(--radius-sm);padding:18px 24px;text-align:center;font-weight:600;color:var(--brown-700);margin-top:24px}
+@media (max-width:1080px){.process-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.process-grid{grid-template-columns:1fr}}
+
+/* Zones (Regional Network) */
+.zones-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.zone-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border-top:5px solid var(--orange);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.zone-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.zone-header{padding:26px 26px 14px}
+.zone-header h3{font-size:1.35rem;margin:0 0 4px;color:var(--brown-700);letter-spacing:.02em}
+.zone-header .zone-sub{font-weight:700;color:var(--orange-600);text-transform:uppercase;font-size:.88rem;letter-spacing:.08em}
+.zone-list{list-style:none;padding:0 26px 16px;margin:0;display:grid;gap:6px}
+.zone-list li{position:relative;padding-left:18px;color:var(--ink);font-weight:600;font-size:.95rem}
+.zone-list li::before{content:"•";position:absolute;left:0;color:var(--orange-600);font-size:1.2rem;line-height:1}
+.zone-media{aspect-ratio:16/10;overflow:hidden;margin:0 20px;border-radius:14px;background:var(--sand)}
+.zone-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.zone-card:hover .zone-media img{transform:scale(1.05)}
+.zone-stat{margin:18px 20px 24px;background:var(--sand);border-radius:12px;padding:12px 16px;text-align:center;font-weight:700;color:var(--brown-700);font-size:1.02rem}
+@media (max-width:960px){.zones-grid{grid-template-columns:1fr;max-width:520px;margin:32px auto 0}}
+
+/* Distribution Tables & Stats */
+.dist-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.dist-box{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.dist-box h3{margin-bottom:16px;color:var(--brown-700);font-size:1.15rem}
+.dist-table{width:100%;border-collapse:collapse;text-align:left;font-size:.92rem}
+.dist-table th{background:var(--sand);color:var(--brown-700);padding:10px 14px;font-weight:700;font-family:var(--font-body);border-bottom:2px solid var(--line);text-transform:uppercase;font-size:.8rem;letter-spacing:.04em}
+.dist-table td{padding:10px 14px;border-bottom:1px solid var(--line);color:var(--ink)}
+.dist-table tr:last-child td{border-bottom:0}
+.dist-table .total-row{background:#FFFBF6;font-weight:700;color:var(--brown-700)}
+.callout-box{background:var(--sand);border-radius:var(--radius-sm);padding:20px 24px;margin-top:28px;border-left:4px solid var(--orange)}
+.callout-box p{margin:0;color:var(--brown-700);font-weight:600;font-size:.98rem;line-height:1.6}
+@media (max-width:900px){.dist-grid{grid-template-columns:1fr}}
+
+/* Business Breakdown Tags */
+.biz-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:28px}
+.biz-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px;text-align:center;box-shadow:var(--shadow)}
+.biz-item strong{display:block;font-size:1.4rem;font-family:var(--font-head);color:var(--orange-600);line-height:1;margin-bottom:6px}
+.biz-item span{display:block;font-size:.85rem;color:var(--muted);font-weight:600;line-height:1.3}
+.biz-item small{display:block;font-size:.75rem;color:var(--brown);margin-top:4px}
+@media (max-width:900px){.biz-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:540px){.biz-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* Sustainability & Funding */
+.sustain-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;margin-top:36px;align-items:start}
+.sustain-card{background:#fff;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow);border-top:5px solid var(--orange)}
+.sustain-pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.sustain-pillar{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius-sm);padding:18px}
+.sustain-pillar h4{font-family:var(--font-body);font-size:.95rem;color:var(--brown-700);margin:0 0 6px;font-weight:700}
+.sustain-pillar p{color:var(--muted);font-size:.85rem;margin:0;line-height:1.5}
+.allocation-badge{background:linear-gradient(135deg,var(--orange),var(--brown));color:#fff;border-radius:var(--radius-sm);padding:20px;margin-top:20px;text-align:center}
+.allocation-badge strong{display:block;font-size:1.3rem;font-family:var(--font-head);margin-bottom:6px}
+.allocation-badge p{margin:0;font-size:.92rem;opacity:.95}
+@media (max-width:900px){.sustain-grid{grid-template-columns:1fr}.sustain-pillars{grid-template-columns:1fr}}
+
+/* Partners */
+.partners-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
+.partner-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.partner-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--orange)}
+.partner-card img{max-height:120px;width:auto;object-fit:contain;margin-bottom:14px;border-radius:12px}
+.partner-card h3{font-family:var(--font-body);font-size:.95rem;color:var(--brown-700);margin:0;font-weight:700}
+@media (max-width:960px){.partners-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:540px){.partners-grid{grid-template-columns:1fr}}
+
+/* Team Photo & Avatar */
+.member-avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.team-group-banner{margin-top:56px;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.team-group-banner img{width:100%;max-height:540px;object-fit:cover}
+.team-group-caption{padding:18px 24px;text-align:center;color:var(--muted);font-weight:600;font-size:.95rem;background:var(--cream);border-top:1px solid var(--line)}
+
+
+/* Donor Explainer Video */
+.explainer-video-wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow-lg);margin-top:36px}
+.explainer-video-player{position:relative;border-radius:var(--radius-sm);overflow:hidden;background:#000;box-shadow:var(--shadow);aspect-ratio:16/9}
+.explainer-video-player video{width:100%;height:100%;display:block;object-fit:cover}
+.explainer-video-info h3{font-size:1.45rem;color:var(--brown-700);margin:0 0 12px;font-family:var(--font-head)}
+.explainer-video-info p{color:var(--muted);line-height:1.6;margin-bottom:16px;font-size:.95rem}
+.explainer-points{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}
+.explainer-points li{position:relative;padding-left:22px;font-size:.92rem;color:var(--ink);line-height:1.45}
+.explainer-points li::before{content:"✓";position:absolute;left:0;color:var(--orange-600);font-weight:700}
+@media (max-width:960px){.explainer-video-wrap{grid-template-columns:1fr;padding:22px}}
+
+/* Dual Location Contact */
+.offices-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:28px}
+.office-card{background:#fff;border-radius:var(--radius);padding:24px;box-shadow:0 4px 14px -10px rgba(94,44,18,.4);border-left:4px solid var(--orange)}
+.office-card h3{font-family:var(--font-body);font-size:1.1rem;color:var(--brown-700);margin:0 0 12px;font-weight:700;display:flex;align-items:center;gap:8px}
+.office-card p,.office-card a{margin:0 0 8px;font-size:.95rem;color:var(--ink);display:block;text-decoration:none}
+.office-card a:hover{color:var(--orange-600)}
+.office-card small{color:var(--muted);font-weight:600}
+@media (max-width:700px){.offices-grid{grid-template-columns:1fr}}
+
 /* ============================================================
    1. DESIGN TOKENS — colours taken from the HEWT logo
    ============================================================ */
@@ -550,11 +650,13 @@ button,input,textarea,select{font:inherit}
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#programs">Programs</a></li>
+        <li><a href="#how-we-do">How We Do</a></li>
+        <li><a href="#network">Network</a></li>
         <li><a href="#why-hewt">Why HEWT</a></li>
+        <li><a href="#donor-video">Video</a></li>
         <li><a href="#stories">Stories</a></li>
-        <li><a href="#gallery">Gallery</a></li>
         <li><a href="#team">Team</a></li>
-        <li><a href="#news">News</a></li>
+        <li><a href="#partners">Partners</a></li>
         <li><a href="#get-involved">Get Involved</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -584,8 +686,8 @@ button,input,textarea,select{font:inherit}
         <a class="btn btn--primary" href="https://i-care-foundation.org/charity/hewt/donate/?org=HEWT&amp;amount=0" target="_blank" rel="noopener">
           <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Donate Now
         </a>
-        <a class="btn btn--ghost" href="#get-involved">Get Involved
-          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        <a class="btn btn--ghost" href="#donor-video">
+          <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg>Watch Explainer Video
         </a>
       </div>
       <ul class="hero-trust">
@@ -600,8 +702,186 @@ button,input,textarea,select{font:inherit}
       </div>
       <div class="hero-mark" aria-hidden="true"><img src="assets/img/favicon-180.png" alt="" width="180" height="180"></div>
       <div class="hero-badge">
-        <strong>4,000+</strong>
-        <span>beneficiaries supported through interest-free loans</span>
+        <strong>5,000+</strong>
+        <span>beneficiaries empowered nationwide through interest-free loans</span>
+      </div>
+    </div>
+  </div>
+
+<!-- ============================================================
+     REGIONAL NETWORK & IMPACT (PDF Pages 6, 7, 8, 9, 11, 12, 13)
+     ============================================================ -->
+<section class="section section--sand" id="network" aria-labelledby="network-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Nationwide Outreach</p>
+      <h2 id="network-title">A growing Qarz e hasna network across three provinces</h2>
+      <p class="lead">HEWT Foundation's Qarz-e-Hasna program operates across urban, semi-urban, and remote underserved regions of Pakistan, with special focus on hard-to-reach and poverty-stricken areas.</p>
+    </div>
+
+    <!-- Three Zones Cards (PDF Pages 6, 7, 8) -->
+    <div class="zones-grid">
+      <article class="zone-card reveal">
+        <div class="zone-header">
+          <span class="zone-sub">Sindh</span>
+          <h3>SOUTH ZONE</h3>
+        </div>
+        <ul class="zone-list">
+          <li>Karachi East</li>
+          <li>Korangi/Landhi Karachi</li>
+          <li>Keamari, Karachi</li>
+          <li>Mithi, Tharparkar</li>
+          <li>Nagar, Tharparkar</li>
+        </ul>
+        <div class="zone-media">
+          <img src="assets/img/zones/sindh-mazar-quaid.jpg" alt="Mazar-e-Quaid, Karachi — South Zone" loading="lazy">
+        </div>
+        <div class="zone-stat">
+          288 Loans · PKR 12.85M disbursed
+        </div>
+      </article>
+
+      <article class="zone-card reveal reveal-delay-1">
+        <div class="zone-header">
+          <span class="zone-sub">Khyber Pakhtunkhwa</span>
+          <h3>NORTH ZONE</h3>
+        </div>
+        <ul class="zone-list">
+          <li>Bannu</li>
+          <li>Lakki Marwat</li>
+          <li>Peshawar</li>
+        </ul>
+        <div class="zone-media">
+          <img src="assets/img/zones/kpk-bab-e-khyber.jpg" alt="Bab-e-Khyber, Peshawar — North Zone" loading="lazy">
+        </div>
+        <div class="zone-stat">
+          334 Loans · PKR 11.71M Disbursed
+        </div>
+      </article>
+
+      <article class="zone-card reveal reveal-delay-2">
+        <div class="zone-header">
+          <span class="zone-sub">Punjab &amp; Islamabad</span>
+          <h3>CENTRAL ZONE</h3>
+        </div>
+        <ul class="zone-list">
+          <li>Lahore</li>
+          <li>Islamabad/Rawalpindi</li>
+          <li>Narang Mandi</li>
+        </ul>
+        <div class="zone-media">
+          <img src="assets/img/zones/punjab-faisal-mosque.jpg" alt="Faisal Mosque, Islamabad — Central Zone" loading="lazy">
+        </div>
+        <div class="zone-stat">
+          47 Loans · PKR 2.05M Disbursed
+        </div>
+      </article>
+    </div>
+
+    <div class="callout-box reveal" style="text-align:center;margin-top:32px">
+      <p>As on July 2024 to September 2026, maintaining near 100% recovery rate nationwide across South, North, and Central Zones.</p>
+    </div>
+
+    <!-- Regional Distribution Summary (PDF Page 11 & 12) -->
+    <div class="dist-grid reveal">
+      <div class="dist-box">
+        <h3>1. Zone Wise Summary (FY 2025 - 2026)</h3>
+        <table class="dist-table">
+          <thead>
+            <tr>
+              <th>Zones</th>
+              <th>No. of Beneficiaries</th>
+              <th>QH Disbursed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>South Zone</td>
+              <td>163</td>
+              <td>PKR 7,380,000</td>
+            </tr>
+            <tr>
+              <td>North Zone</td>
+              <td>149</td>
+              <td>PKR 5,118,000</td>
+            </tr>
+            <tr class="total-row">
+              <td>Total</td>
+              <td>312</td>
+              <td>PKR 12,498,000</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3 style="margin-top:28px">Gender Inclusion (PDF Page 13)</h3>
+        <p style="color:var(--muted);font-size:.95rem;margin-bottom:12px">HEWT Foundation places strong emphasis on women's economic empowerment:</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div style="background:var(--cream);padding:14px;border-radius:12px;border:1px solid var(--line);text-align:center">
+            <strong style="font-size:1.8rem;color:var(--orange-600);font-family:var(--font-head);display:block">70%</strong>
+            <span style="font-size:.85rem;font-weight:600;color:var(--brown-700)">Women Beneficiaries</span>
+            <small style="display:block;font-size:.75rem;color:var(--muted);margin-top:4px">Home-based &amp; small-scale businesses</small>
+          </div>
+          <div style="background:var(--cream);padding:14px;border-radius:12px;border:1px solid var(--line);text-align:center">
+            <strong style="font-size:1.8rem;color:var(--brown);font-family:var(--font-head);display:block">30%</strong>
+            <span style="font-size:.85rem;font-weight:600;color:var(--brown-700)">Men Beneficiaries</span>
+            <small style="display:block;font-size:.75rem;color:var(--muted);margin-top:4px">Livelihood activities sustaining family income</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="dist-box">
+        <h3>2. Geographical Location Summary (FY 2025 - 2026)</h3>
+        <table class="dist-table">
+          <thead>
+            <tr>
+              <th>Location</th>
+              <th>Beneficiaries</th>
+              <th>QH Disbursed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td colspan="3" style="background:#FFFBF6;font-weight:700;color:var(--orange-600)">South Zone (Sindh)</td></tr>
+            <tr><td>Diplo, Tharparkar</td><td>12</td><td>PKR 492,000</td></tr>
+            <tr><td>Mithi, Tharparkar</td><td>75</td><td>PKR 3,204,000</td></tr>
+            <tr><td>Nagar, Tharparkar</td><td>42</td><td>PKR 2,016,000</td></tr>
+            <tr><td>Karachi East</td><td>31</td><td>PKR 1,524,000</td></tr>
+            <tr><td>Korangi / Landhi</td><td>3</td><td>PKR 144,000</td></tr>
+            <tr><td colspan="3" style="background:#FFFBF6;font-weight:700;color:var(--orange-600)">North Zone (Khyber Pakhtunkhwa)</td></tr>
+            <tr><td>Lakki Marwat</td><td>24</td><td>PKR 660,000</td></tr>
+            <tr><td>Bannu</td><td>21</td><td>PKR 672,000</td></tr>
+            <tr><td>Peshawar</td><td>104</td><td>PKR 3,786,000</td></tr>
+            <tr class="total-row">
+              <td>Grand Total</td>
+              <td>312</td>
+              <td>PKR 12,498,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Overall Recovery Rate Highlight Box (PDF Page 12) -->
+    <div class="callout-box reveal" style="border-left-color:var(--brown)">
+      <p><strong>Program Performance:</strong> Overall, the program has reached 312 beneficiaries with QH disbursements of PKR 12.498 million. The overall recovery rate stands at an impressive <strong>98%</strong>, reflecting strong repayment performance and community trust.</p>
+    </div>
+
+    <!-- Current Portfolio Highlights (PDF Page 9) -->
+    <div class="dist-box reveal" style="margin-top:32px">
+      <h3>Our Progress &amp; Impact (Cumulative &amp; Active Portfolio)</h3>
+      <p style="color:var(--muted);font-size:1rem;line-height:1.6">Since <strong>2012</strong>, HEWT Foundation has empowered over <strong>5,000</strong> beneficiaries nationwide: more than <strong>4,400</strong> through the Trust entity and more than <strong>600</strong> through the HEWT Foundation entity. Over <strong>PKR 100 million</strong> has been disbursed under our Qarz-e-Hasna program, with a <strong>100%</strong> recovery rate that ensures sustainability and donor confidence. We stay connected with beneficiaries well beyond program closure, tracking their business progress over the long term.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px">
+        <div style="background:var(--cream);padding:18px;border-radius:12px;border:1px solid var(--line)">
+          <span style="font-size:1.6rem;font-weight:700;font-family:var(--font-head);color:var(--brown-700);display:block">314 Families</span>
+          <span style="font-size:.88rem;color:var(--muted)">Empowered in FY 2025-26 with PKR 12.49M disbursed</span>
+        </div>
+        <div style="background:var(--cream);padding:18px;border-radius:12px;border:1px solid var(--line)">
+          <span style="font-size:1.6rem;font-weight:700;font-family:var(--font-head);color:var(--brown-700);display:block">350+ Active</span>
+          <span style="font-size:.88rem;color:var(--muted)">Beneficiaries running small businesses (PKR 15.44M+ cumulative active)</span>
+        </div>
+        <div style="background:var(--cream);padding:18px;border-radius:12px;border:1px solid var(--line)">
+          <span style="font-size:1.6rem;font-weight:700;font-family:var(--font-head);color:var(--orange-600);display:block">100% Recovery</span>
+          <span style="font-size:.88rem;color:var(--muted)">Active portfolio from Oct 2025 onward with 1-month grace period</span>
+        </div>
       </div>
     </div>
   </div>
@@ -614,20 +894,20 @@ button,input,textarea,select{font:inherit}
   <div class="container">
     <div class="stats-grid">
       <div class="stat reveal">
-        <span class="stat-num" data-count="4000" data-suffix="+">4,000+</span>
-        <span class="stat-label">Beneficiaries</span>
+        <span class="stat-num" data-count="5000" data-suffix="+">5,000+</span>
+        <span class="stat-label">Beneficiaries Empowered</span>
       </div>
       <div class="stat reveal reveal-delay-1">
-        <span class="stat-num" data-count="500" data-prefix="$" data-suffix="K">$500K</span>
-        <span class="stat-label">Distributed Loan Amount</span>
+        <span class="stat-num" data-count="100" data-prefix="PKR " data-suffix="M+">PKR 100M+</span>
+        <span class="stat-label">Disbursed under Qarz-e-Hasna</span>
       </div>
       <div class="stat reveal reveal-delay-2">
-        <span class="stat-num" data-count="90" data-suffix="%">90%</span>
-        <span class="stat-label">Loan Return Rate</span>
+        <span class="stat-num" data-count="100" data-suffix="%">100%</span>
+        <span class="stat-label">Loan Recovery Rate</span>
       </div>
       <div class="stat reveal reveal-delay-3">
         <span class="stat-num" data-count="0" data-suffix="%">0%</span>
-        <span class="stat-label">Interest Charged — Ever</span>
+        <span class="stat-label">Interest Charged (100% Interest-Free)</span>
       </div>
     </div>
   </div>
@@ -648,35 +928,40 @@ button,input,textarea,select{font:inherit}
       <div class="reveal reveal-delay-1">
         <p class="eyebrow">About Us</p>
         <h2 id="about-title">Breaking the cycle of intergenerational poverty</h2>
-        <p>HEWT Foundation was founded in 2012, with the previous name "HEWT – Human Empowerment and Welfare Trust" registered under the Trust Act 1882 and afterward re-registered in SECP as "HEWT Foundation" under Section 42 of the Companies Act 2017, operating from Karachi, Pakistan.</p>
-        <p class="about-quote">According to the World Bank, 10 percent of the world's population, or 780 million people, lives on less than $1.90 USD per day.</p>
-        <p>We believe that we can break down this vicious cycle of intergenerational poverty by building a system of financial inclusion for all. We believe that providing small, interest-free loans to those in poverty has the power to transform families and entire communities in a radical way. By providing these loans without collateral, and interest-free, we empower these women and families to get their business ideas up and running, and even expand.</p>
-        <p>The income generated from these small businesses allows these families to finance their children's school fees, improve their homes, and revamp their lives.</p>
+        <p><strong>HEWT Foundation</strong> was established in <strong>2012</strong> under its original name, "HEWT – Human Empowerment and Welfare Trust," and was duly registered under the <strong>Trust Act, 1882</strong>. At the end of <strong>June 2024</strong>, in order to strengthen governance, enhance transparency, and align with modern regulatory frameworks, the organization was <strong>re-registered with the Securities and Exchange Commission of Pakistan (SECP) as "HEWT Foundation" under Section 42 of the Companies Act, 2017</strong>, and began operating under this structure in <strong>July 2024</strong>. Based in Karachi, Pakistan, HEWT Foundation is a not-for-profit organization committed to ethical, structured, and sustainable social development.</p>
+        <div class="about-quote">
+          <p style="margin:0 0 .5rem"><strong>Mission:</strong> To uplift vulnerable families by enabling them to start small businesses and become self-sustainable.</p>
+          <p style="margin:0"><strong>Vision:</strong> A world where every person has the opportunity to build a dignified life regardless of socio-economic status.</p>
+        </div>
+        <p>HEWT Foundation empowers underprivileged individuals through a transparent, technology-enabled Qarz-e-Hasna (QH) (interest-free loan) program, with a strong focus on women’s economic empowerment while also supporting deserving men across Pakistan. The program enables small businesses such as tailoring, embroidery, beauty parlors, salons, and street vending promoting dignity, financial inclusion, and sustainable livelihoods.</p>
+        <p>Beyond microfinance, HEWT Foundation carries out need-based welfare initiatives, including Iftar drives, ration distribution, clothes and Eidi for children, winter relief, medical and grocery support for highly vulnerable families, and Qurbani distribution during Eid-ul-Azha ensuring care, compassion, and dignity for those most in need.</p>
         <ul class="org-facts" aria-label="Organisation details">
-          <li>Founded 2012</li>
+          <li>Established 2012</li>
           <li>Karachi, Pakistan</li>
-          <li>SECP · Section 42, Companies Act 2017</li>
-          <li>Formerly registered under Trust Act 1882</li>
+          <li>SECP · Section 42, Companies Act 2017 (Re-registered June 2024)</li>
+          <li>Formerly Trust Act 1882</li>
+          <li>70% Women Beneficiaries</li>
+          <li>100% Recovery Rate</li>
         </ul>
       </div>
     </div>
 
-    <!-- Who we are / What we do / Our history (Home page) -->
+    <!-- Who we are / What we do / Our history -->
     <div class="pillars">
       <article class="pillar reveal">
         <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
         <h3>Who we are</h3>
-        <p>We are a dedicated team of passionate volunteers and committed employees, united by our shared mission to achieve the organization's goals and objectives in pursuit of a noble cause.</p>
+        <p>A not-for-profit organization committed to ethical, structured, and sustainable social development, licensed under Section 42 of the Companies Act 2017 with SECP and operating from Karachi, Pakistan.</p>
       </article>
       <article class="pillar reveal reveal-delay-1">
         <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div>
         <h3>What we do</h3>
-        <p>Our focus is on women empowerment through interest-free loans (Qarz-e-Hasna), helping them turn business ideas into sustainable sources of income for their families.</p>
+        <p>Transparent, technology-enabled Qarz-e-Hasna microfinance with a focus on women’s economic empowerment, paired with essential welfare initiatives: Iftar drives, ration, winter relief, and medical aid.</p>
       </article>
       <article class="pillar reveal reveal-delay-2">
         <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg></div>
         <h3>Our History</h3>
-        <p>Founded in 2012 in Karachi, Pakistan, HEWT Foundation has supported more than 4,000 beneficiaries through interest-free loans. With the hard work of our team, we've expanded beyond Pakistan and are now working to extend our impact across Africa.</p>
+        <p>Established in 2012 under the Trust Act 1882, HEWT has empowered over 5,000 beneficiaries nationwide (4,400+ Trust, 600+ Foundation) with over PKR 100M disbursed and a 100% recovery rate.</p>
       </article>
     </div>
   </div>
@@ -690,39 +975,85 @@ button,input,textarea,select{font:inherit}
     <div class="section-head reveal">
       <p class="eyebrow">What We Do</p>
       <h2 id="programs-title">Small loans. Lasting change.</h2>
-      <p class="lead">Our interest-free loan program is designed to help women and families in need of financial assistance. Our loans are used to further these women's business ideas and lead them to the path of economic self-sufficiency.</p>
+      <p class="lead">HEWT Foundation empowers underprivileged individuals through a transparent, technology-enabled Qarz-e-Hasna (interest-free loan) program, with a strong focus on women’s economic empowerment while also supporting deserving men across Pakistan.</p>
     </div>
 
     <div class="cards">
       <article class="card reveal">
-        <div class="card-media"><img src="assets/img/EMPOWER.webp" alt="A woman beside her sewing machine in the mountains of northern Pakistan" width="1353" height="666" loading="lazy"></div>
+        <div class="card-media"><img src="assets/img/EMPOWER.webp" alt="A woman beside her sewing machine in northern Pakistan" width="1353" height="666" loading="lazy"></div>
         <div class="card-body">
           <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></div>
-          <h3>Interest-Free Loans</h3>
-          <p>Qarz-e-Hasna loans with no interest and no collateral, repaid in easy 12 monthly installments — so families only ever pay back what they borrowed.</p>
+          <h3>Qarz-e-Hasna Microfinance</h3>
+          <p>Enabling micro-enterprises such as tailoring, embroidery, beauty parlors, salons, and street vending with zero interest and zero collateral, repaid in 12 monthly installments.</p>
           <a class="card-link" href="#qarz-e-hasna">Learn more <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
 
       <article class="card reveal reveal-delay-1">
-        <div class="card-media"><img src="assets/img/grow.webp" alt="A young shopkeeper standing in his small grocery shop stocked with biscuits and snacks" width="1353" height="666" loading="lazy"></div>
+        <div class="card-media"><img src="assets/img/grow.webp" alt="A shopkeeper standing in his grocery shop" width="1353" height="666" loading="lazy"></div>
         <div class="card-body">
           <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></div>
-          <h3>Sponsor a Family</h3>
-          <p>The money you donate today can help a business get off the ground, and forever change the life of a family in need.</p>
+          <h3>Need-Based Welfare Relief</h3>
+          <p>Beyond microfinance, carrying out Iftar drives, ration distribution, clothes and Eidi for children, winter relief, medical & grocery support, and Eid-ul-Azha Qurbani distribution.</p>
           <a class="card-link" href="#get-involved">Learn more <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
 
       <article class="card reveal reveal-delay-2">
-        <div class="card-media"><img src="assets/img/improve.webp" alt="A woman holds up a colourful hand-stitched patchwork quilt" width="1353" height="666" loading="lazy"></div>
+        <div class="card-media"><img src="assets/img/improve.webp" alt="A woman holds up a colourful hand-stitched quilt" width="1353" height="666" loading="lazy"></div>
         <div class="card-body">
           <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></div>
-          <h3>Donate Now</h3>
-          <p>For a small donation, you could help change the lives of impoverished families across the globe.</p>
+          <h3>Sponsor a Future</h3>
+          <p>Sponsor a micro-entrepreneur with 100% traceable updates through our web portal. 80% directly funds social impact and 20% covers operations.</p>
           <a class="card-link" href="https://i-care-foundation.org/charity/hewt/donate/?org=HEWT&amp;amount=0" target="_blank" rel="noopener">Donate <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
+    </div>
+
+    <!-- HOW WE DO (Page 5 of PDF) -->
+    <div id="how-we-do" style="padding-top:80px">
+      <div class="section-head reveal" style="margin-bottom:0">
+        <p class="eyebrow">Our Methodology</p>
+        <h2>How We Do?</h2>
+        <p class="lead">A community-based, tech-enabled process for beneficiary verification, cashless disbursement, recovery, and impact monitoring with Takaful protection.</p>
+      </div>
+
+      <div class="process-grid reveal">
+        <article class="process-card">
+          <span class="process-num">1</span>
+          <h3>Anchor Person</h3>
+          <span class="process-badge">Community Reps</span>
+          <p>Trained community-level reps identify deserving applicants and verify social credibility.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">2</span>
+          <h3>Screening</h3>
+          <span class="process-badge">AF-01 · PKR 250</span>
+          <p>A nominal AF-01 application (PKR 250) filters serious applicants after eligibility checks.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">3</span>
+          <h3>Multi Tier Approval</h3>
+          <span class="process-badge">Collective System</span>
+          <p>Local, Zonal &amp; Central Disbursement Committees ensure collective decision-making.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">4</span>
+          <h3>Cashless Disbursement</h3>
+          <span class="process-badge">Fintech · JazzCash</span>
+          <p>Secure fintech (JazzCash) channels for disbursement and recovery fully traceable.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-num">5</span>
+          <h3>Sharia Compliant Takaful</h3>
+          <span class="process-badge">One-time PKR 200</span>
+          <p>One-time PKR 200 contribution waives outstanding installments on a beneficiary's demise.</p>
+        </article>
+      </div>
+
+      <div class="process-banner reveal">
+        HEWT uses a community-based, tech-enabled process for beneficiary verification, cashless disbursement, recovery, and impact monitoring with Takaful protection.
+      </div>
     </div>
   </div>
 </section>
@@ -788,7 +1119,71 @@ button,input,textarea,select{font:inherit}
       <div class="feature reveal reveal-delay-2"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><h3>12 Monthly Installments</h3></div>
       <div class="feature reveal reveal-delay-3"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><h3>Empowering Through Entrepreneurship</h3></div>
     </div>
-    <p class="lead reveal" style="max-width:860px;margin:0 auto;text-align:center">HEWT's Qarz-e-Hasna program for small business establishment is centered on financially disadvantaged individuals who possess the capability to operate small businesses and have the integrity to fulfill their repayment commitments. This initiative aligns with HEWT's mission of fostering economic empowerment and self-reliance within deserving communities.</p>
+    <p class="lead reveal" style="max-width:860px;margin:0 auto 40px;text-align:center">HEWT's Qarz-e-Hasna program for small business establishment is centered on financially disadvantaged individuals who possess the capability to operate small businesses and have the integrity to fulfill their repayment commitments. All Qarz-e-Hasna financing includes a one-month grace period, with repayments commencing from the following month, maintaining a 100% recovery rate.</p>
+
+    <!-- Nature of Businesses Supported (PDF Page 10 & 14) -->
+    <div class="section-head reveal" style="margin-top:64px;margin-bottom:0">
+      <p class="eyebrow">Enterprise Categories</p>
+      <h2>Nature of Businesses Supported</h2>
+      <p class="lead">Supporting diverse micro and small enterprises tailored to local skills and market opportunities across Pakistan (FY 2025–2026).</p>
+    </div>
+
+    <div class="biz-grid reveal">
+      <div class="biz-item">
+        <strong>72</strong>
+        <span>Stall, Shop &amp; Cabin</span>
+        <small>50 Female · 22 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>55</strong>
+        <span>Garments &amp; Footwear</span>
+        <small>38 Female · 17 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>52</strong>
+        <span>Tailoring &amp; Handicrafts</span>
+        <small>37 Female · 15 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>27</strong>
+        <span>Livestock Farming</span>
+        <small>19 Female · 8 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>27</strong>
+        <span>Bykea &amp; FoodPanda</span>
+        <small>19 Female · 8 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>26</strong>
+        <span>Food &amp; Catering</span>
+        <small>18 Female · 8 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>14</strong>
+        <span>Beauty Parlour &amp; Cosmetics</span>
+        <small>10 Female · 4 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>14</strong>
+        <span>Computer, Mobile &amp; Stationary</span>
+        <small>10 Female · 4 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>13</strong>
+        <span>Mechanic &amp; Hardware</span>
+        <small>9 Female · 4 Male</small>
+      </div>
+      <div class="biz-item">
+        <strong>12</strong>
+        <span>Other Skilled Trades</span>
+        <small>8 Female · 4 Male</small>
+      </div>
+    </div>
+
+    <div class="callout-box reveal">
+      <p>This distribution highlights the diverse nature of businesses supported by HEWT during FY 2025–2026. Beneficiaries are engaged across a wide range of sectors, including tailoring and embroidery, garments and footwear, livestock, food and catering, retail, beauty services, and skilled trades. Both male and female entrepreneurs are represented across different business categories, reflecting HEWT's tailored approach to local livelihood needs.</p>
+    </div>
   </div>
 </section>
 
@@ -948,44 +1343,204 @@ button,input,textarea,select{font:inherit}
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Meet the Team</p>
-      <h2 id="team-title">The people behind HEWT</h2>
-      <p class="lead">Our Team is comprised of a central leadership team, located in Pakistan.</p>
+      <h2 id="team-title">Our Team</h2>
+      <p class="lead">Dedicated leadership, governance, and operational professionals driving transparent, tech-enabled social impact across Pakistan.</p>
     </div>
 
-    <div class="team-intro">
-      <p class="reveal">We could not do the work that we do today without our local representatives, or "anchor people," people like Saleema.</p>
-      <p class="reveal reveal-delay-1">These local representatives are the ones who source clients who would most likely benefit from our services,</p>
-      <p class="reveal reveal-delay-2">ensure that they use their loan resources wisely, and pay them back on time.</p>
-    </div>
-
-    <!-- [ADD: team photos] — swap .member-avatar initials for <img> when portraits are available -->
+    <!-- Board & Senior Leadership (PDF Page 18) -->
     <div class="team">
       <article class="member reveal">
-        <div class="member-avatar" aria-hidden="true">NI</div>
-        <h3>Muhammad Nadeem Iqbal</h3>
-        <p class="role">CEO &amp; CIO</p>
-        <span class="tag">Director</span>
-        <p>Muhammad Nadeem Iqbal serves as first director at HEWT Foundation. He has been part of HEWT's leadership since 2023 and has served as CEO &amp; CIO since July 2025.</p>
-        <p>He brings over 38 years of experience in IT, software development, and organizational management. He spent most of his professional career with EOBI, where he progressed from Executive Officer to Director and Deputy Director General (IT), leading technology, automation, and operational initiatives. He brings this experience together with his passion for social service, helping strengthen the organization's systems, operations, and overall impact.</p>
+        <div class="member-avatar"><img src="assets/img/team/zulki-khan.jpg" alt="Zulki Khan" width="339" height="339" loading="lazy"></div>
+        <h3>Zulki Khan</h3>
+        <p class="role">FOUNDER</p>
+        <span class="tag">Leadership</span>
+        <p>Zulki Khan is a technologist, angel investor, serial entrepreneur, and published author with 25+ years of global business and technology experience. He has founded/co-founded 6+ companies across technology, manufacturing, healthcare, real estate, media, and mining, and holds BSEE and MBA degrees.</p>
       </article>
+
       <article class="member reveal reveal-delay-1">
-        <div class="member-avatar" aria-hidden="true">HA</div>
-        <h3>Syed Haider Abbas</h3>
-        <p class="role">Head – Admin &amp; Finance</p>
-        <span class="tag">Director</span>
-        <p>Syed Haider Abbas serves as a Director at HEWT Foundation and oversees the organization's administrative and financial affairs, including accounting, financial planning, analysis, and the collection and tracking of loan repayments.</p>
-        <p>He brings extensive experience from EOBI (Employees' Old-Age Benefits Institution), where he served in various finance-related positions, including Assistant Director General of Finance. His experience supports HEWT Foundation in maintaining sound financial management and effective administrative operations.</p>
-      </article>
-      <article class="member reveal reveal-delay-2">
-        <div class="member-avatar" aria-hidden="true">SS</div>
+        <div class="member-avatar"><img src="assets/img/team/shujat-siddiqui.jpg" alt="Shujat Siddiqui" width="339" height="339" loading="lazy"></div>
         <h3>Shujat Siddiqui</h3>
-        <p class="role">Chairman</p>
-        <span class="tag">Director</span>
-        <p>Shujat is the third Director of HEWT Foundation and handles all audit and accounting aspects of the organization, including managing investments, managing vendor audit teams and serving as an internal auditor.</p>
-        <p>He holds a BA in Statistics and Mathematics and MA in Statistics from Karachi University. He is a fellow at the Institute of Actuaries, London. He has served at EOBI (Employees' Old Age Benefits Institution) in several different capacities as well as other organizations in Pakistan, such as Akhtar &amp; Hasan Limited, UNDP as well as in General Life Assurance Society, London, UK.</p>
+        <p class="role">CHAIRMAN &amp; DIRECTOR</p>
+        <span class="tag">Board of Directors</span>
+        <p>Mr. Shujat Siddiqui oversees all accounting operations at HEWT, including audits and investment management. A Fellow of the Institute of Actuaries (1976) with a first-class MA in Statistics, he built his career across Eastern Federal Union, Clinical Medical &amp; General Life Assurance Society (UK), and EOBI, before joining Akhtar &amp; Hasan in 1986. Was appointed Actuary to State Life Insurance Corporation of Pakistan and Asia Care Health &amp; Life Insurance Company Limited.</p>
+      </article>
+
+      <article class="member reveal reveal-delay-2">
+        <div class="member-avatar"><img src="assets/img/team/muhammad-nadeem-iqbal.jpg" alt="Muhammad Nadeem Iqbal" width="340" height="339" loading="lazy"></div>
+        <h3>Muhammad Nadeem Iqbal</h3>
+        <p class="role">C.E.O. / C.I.O. DIRECTOR</p>
+        <span class="tag">Board of Directors</span>
+        <p>First Director at HEWT Foundation, bringing 38+ years of IT, software development, leadership, and organizational management experience.</p>
+      </article>
+
+      <article class="member reveal">
+        <div class="member-avatar"><img src="assets/img/team/syed-haider-abbas.jpg" alt="Syed Haider Abbas" width="338" height="339" loading="lazy"></div>
+        <h3>Syed Haider Abbas</h3>
+        <p class="role">HOD FINANCE &amp; DIRECTOR</p>
+        <span class="tag">Board of Directors</span>
+        <p>Haider oversees HEWT's financial operations, including planning, analysis, and loan repayment tracking. He previously served in finance roles at EOBI, including Assistant Director General of Finance.</p>
+      </article>
+
+      <!-- Operations & Regional Heads (PDF Page 19) -->
+      <article class="member reveal reveal-delay-1">
+        <div class="member-avatar"><img src="assets/img/team/syed-sami-yezdan.jpg" alt="Syed Sami Yezdan" width="335" height="335" loading="lazy"></div>
+        <h3>Syed Sami Yezdan</h3>
+        <p class="role">DEPUTY MANAGER</p>
+        <span class="tag">Operations &amp; Special Projects</span>
+        <p>Sami leads Operations, Marketing &amp; Special Projects at HEWT, driving micro-credit initiatives and social impact. With an MBA in Marketing &amp; Finance, he brings expertise in project management, technology, and stakeholder engagement.</p>
+      </article>
+
+      <article class="member reveal reveal-delay-2">
+        <div class="member-avatar"><img src="assets/img/team/zia-ul-hasan.jpg" alt="Zia Ul Hasan" width="335" height="335" loading="lazy"></div>
+        <h3>Zia Ul Hasan</h3>
+        <p class="role">RECOVERY HEAD &amp; ZONAL HEAD (SOUTH)</p>
+        <span class="tag">Operations</span>
+        <p>Zia is a banking and operations professional with 13+ years of experience in verification, recovery, and branch management. At HEWT, he serves as Zonal Head – South and Head of Recovery, overseeing operations across Sindh, Balochistan, and nationwide recovery.</p>
+      </article>
+
+      <article class="member reveal">
+        <div class="member-avatar"><img src="assets/img/team/zeeshan-asghar.jpg" alt="Zeeshan Asghar" width="335" height="335" loading="lazy"></div>
+        <h3>Zeeshan Asghar</h3>
+        <p class="role">ZONAL HEAD (CENTRAL)</p>
+        <span class="tag">Operations</span>
+        <p>Zeeshan Asghar serves as Zonal Head, Central Zone (Lahore) at HEWT Foundation, where he oversees loan approvals, recovery, and beneficiary development across Punjab. With over 15 years of experience in human resources and operations management, he has held leadership roles at organizations including Punjab Information Technology Board and Geo TV Network's Dil Ka Rishta initiative. He holds an MBA (HRM) from Allama Iqbal Open University and brings strong expertise in team leadership, strategic planning, and field operations management.</p>
+      </article>
+
+      <article class="member reveal reveal-delay-1">
+        <div class="member-avatar"><img src="assets/img/team/munsif-khan.jpg" alt="Munsif Khan" width="338" height="338" loading="lazy"></div>
+        <h3>Munsif Khan</h3>
+        <p class="role">ZONAL HEAD (NORTH) &amp; DEPUTY MANAGER</p>
+        <span class="tag">Program Development</span>
+        <p>Munsif Khan is Zonal Head, North Zone (Peshawar) at HEWT, overseeing loan approvals, recovery, beneficiary development, and donor engagement across the region. He holds an MA in International Relations with short course in project management from Bulgaria - Fulbright Scholarship and brings 16+ years of experience managing donor-funded grants portfolios (UNICEF, USAID, Global Fund, UN) with organizations including DAI and Creative Associates International.</p>
+      </article>
+
+      <!-- Finance & Administration (PDF Page 20) -->
+      <article class="member reveal reveal-delay-2">
+        <div class="member-avatar"><img src="assets/img/team/faiza-naz.jpg" alt="Faiza Naz" width="339" height="338" loading="lazy"></div>
+        <h3>Faiza Naz</h3>
+        <p class="role">DEPUTY MANAGER FINANCE</p>
+        <span class="tag">Finance</span>
+        <p>Faiza Naz is a finance professional with 9+ years of experience in finance, audit, microfinance, and nonprofits. As Deputy Manager Finance at HEWT, she oversees budgeting, reporting, compliance, audits, and internal financial controls.</p>
+      </article>
+
+      <article class="member reveal">
+        <div class="member-avatar"><img src="assets/img/team/ali-raza-khuwaja.jpg" alt="Ali Raza Khuwaja" width="338" height="338" loading="lazy"></div>
+        <h3>Ali Raza Khuwaja</h3>
+        <p class="role">ASSOCIATE MANAGER</p>
+        <span class="tag">Finance &amp; Administration</span>
+        <p>Ali Raza Khuwaja serves as Associate Manager Finance &amp; Administration at HEWT, overseeing financial planning, budgeting, reporting, and administrative operations. He also supports loan disbursement, repayment tracking, banking, and day-to-day financial activities.</p>
       </article>
     </div>
-    <p class="center" style="margin-top:28px"><span class="placeholder">[ADD: team photos &amp; partner logos]</span></p>
+
+    <!-- Team Group Photo Banner (PDF Page 20) -->
+    <div class="team-group-banner reveal">
+      <img src="assets/img/team/team-group.jpg" alt="HEWT Foundation leadership and partners at commemorative ceremony" loading="lazy">
+      <div class="team-group-caption">
+        HEWT Foundation leadership, directors, and institutional partners celebrating collaborative social impact initiatives.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OUR PARTNERS (PDF Page 21)
+     ============================================================ -->
+<section class="section section--white" id="partners" aria-labelledby="partners-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Strategic Collaborations</p>
+      <h2 id="partners-title">Our Partners</h2>
+      <p class="lead">Collaborating with esteemed organizations, chambers of commerce, and technical institutions across Pakistan to maximize social reach and financial inclusion.</p>
+    </div>
+
+    <div class="partners-grid reveal">
+      <article class="partner-card">
+        <img src="assets/img/partners/idsp-pakistan.png" alt="IDSP Pakistan" loading="lazy">
+        <h3>IDSP Pakistan</h3>
+      </article>
+
+      <article class="partner-card">
+        <img src="assets/img/partners/ngo-world-foundation.png" alt="NGO World Foundation" loading="lazy">
+        <h3>NGO World Foundation</h3>
+      </article>
+
+      <article class="partner-card">
+        <img src="assets/img/partners/wccp-peshawar.png" alt="Woman Chamber of Commerce, Peshawar" loading="lazy">
+        <h3>Woman Chamber of Commerce, Peshawar</h3>
+      </article>
+
+      <article class="partner-card">
+        <img src="assets/img/partners/tabeer-foundation.png" alt="Tabeer Foundation for Change" loading="lazy">
+        <h3>Tabeer Foundation</h3>
+      </article>
+
+      <article class="partner-card">
+        <img src="assets/img/partners/the-hunar-foundation.png" alt="The Hunar Foundation" loading="lazy">
+        <h3>The Hunar Foundation</h3>
+      </article>
+
+      <article class="partner-card">
+        <img src="assets/img/partners/bwba-balochistan.png" alt="Balochistan Women Business Association" loading="lazy">
+        <h3>Balochistan Women Business Association</h3>
+      </article>
+
+      <article class="partner-card">
+        <img src="assets/img/partners/miti.png" alt="Memon Industrial &amp; Technical Institute" loading="lazy">
+        <h3>Memon Industrial &amp; Technical Institute (MITI)</h3>
+      </article>
+
+      <article class="partner-card">
+        <img src="assets/img/partners/waduha-welfare.png" alt="Waduha Welfare Organization" loading="lazy">
+        <h3>Waduha Welfare Organization</h3>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SUSTAINABILITY & FUNDING (PDF Page 15)
+     ============================================================ -->
+<section class="section section--sand" id="sustainability" aria-labelledby="sustain-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Governance &amp; Viability</p>
+      <h2 id="sustain-title">Who &amp; How Funding it? &amp; What is the Sustainability Approach?</h2>
+      <p class="lead">Built on transparency, institutional support, and a structured roadmap toward long-term financial self-sufficiency.</p>
+    </div>
+
+    <div class="sustain-grid reveal">
+      <div class="sustain-card">
+        <p>At present, <strong>HEWT Foundation</strong> is privileged to receive substantial financial support from its Founder, <strong>Zulki Khan</strong>, a globally experienced technologist, angel investor, published author, and serial entrepreneur with over 25 years of leadership across diverse industries and continents. His generous contributions support both the Foundation’s operational requirements and its <strong>Qarz-e-Hasna (interest-free microfinance) program</strong>, enabling HEWT to operate with strong governance, transparency, and measurable social impact.</p>
+        <p>While deeply grateful for the Founder’s continued support, HEWT Foundation recognizes the importance of achieving financial self-sufficiency over time. To support this vision, the Foundation is strengthened through the development of independent, ethical, and legally compliant business activities, with generated surpluses directed toward covering operational expenses.</p>
+        <div class="allocation-badge">
+          <strong>Transparent Fund Allocation: 20% / 80%</strong>
+          <p>For every donation received, <strong>20%</strong> is allocated toward operational expenses, while <strong>80%</strong> is directed toward the Qarz-e-Hasna program and welfare activities, ensuring the vast majority directly supports social impact.</p>
+        </div>
+      </div>
+
+      <div class="sustain-card">
+        <h3 style="font-size:1.2rem;margin-bottom:14px;color:var(--brown-700)">Diversified Funding Base</h3>
+        <p style="color:var(--muted);font-size:.95rem">To expand outreach and ensure long-term sustainability, HEWT Foundation actively engages the wider community through structured fundraising initiatives:</p>
+        <div class="sustain-pillars">
+          <div class="sustain-pillar">
+            <h4>Corporate Partnerships</h4>
+            <p>Collaborating with socially responsible organizations to channel their CSR resources into empowering underprivileged micro-entrepreneurs.</p>
+          </div>
+          <div class="sustain-pillar">
+            <h4>Community &amp; Events</h4>
+            <p>Organizing local events that raise funds while promoting the value of interest-free financing as a tool for inclusive economic growth.</p>
+          </div>
+          <div class="sustain-pillar">
+            <h4>Individual Philanthropy</h4>
+            <p>Engaging financially capable individuals who wish to create meaningful, lasting social impact by supporting livelihood-based empowerment.</p>
+          </div>
+          <div class="sustain-pillar">
+            <h4>Surplus Reinvestment</h4>
+            <p>Developing independent ethical business activities whose surpluses cover operations, safeguarding donor capital.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1008,41 +1563,84 @@ button,input,textarea,select{font:inherit}
 </section>
 
 <!-- ============================================================
+     DONOR EXPLAINER VIDEO
+     ============================================================ -->
+<section class="section section--sand" id="donor-video" aria-labelledby="donor-video-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Donor Presentation</p>
+      <h2 id="donor-video-title">Watch How Your Support Transforms Lives</h2>
+      <p class="lead">A complete presentation on Pakistan's poverty landscape, our revolving interest-free loan model, and why your capital creates sustainable, multi-generational change.</p>
+    </div>
+
+    <div class="explainer-video-wrap reveal">
+      <div class="explainer-video-player">
+        <video controls poster="assets/img/video-explainer-poster.jpg" preload="metadata" playsinline>
+          <source src="assets/video/donors-ppt-explainer.mp4" type="video/mp4">
+          Your browser does not support HTML5 video. You can <a href="assets/video/donors-ppt-explainer.mp4">download the video</a> directly.
+        </video>
+      </div>
+      <div class="explainer-video-info">
+        <span class="process-badge">Comprehensive 3.7-Min Presentation</span>
+        <h3>Empowerment, Dignity &amp; Impact</h3>
+        <p>This presentation outlines the stark economic challenges facing vulnerable Pakistani families and demonstrates how HEWT's cashless, 100% interest-free Qarz-e-Hasna system breaks the cycle of poverty.</p>
+        <ul class="explainer-points">
+          <li><strong>Poverty Context:</strong> Addressing 22%+ of Pakistan's population living below the poverty line</li>
+          <li><strong>Revolving Model:</strong> Loans recycled continuously to empower new micro-entrepreneurs</li>
+          <li><strong>Cashless &amp; Vetted:</strong> Transparent digital onboarding, CNIC verification &amp; field tracking</li>
+          <li><strong>Zero Markup:</strong> 100% interest-free, non-profit welfare model (SECP Section 42)</li>
+        </ul>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn--primary" href="https://i-care-foundation.org/charity/hewt/donate/?org=HEWT&amp;amount=0" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Sponsor a Future
+          </a>
+          <a class="btn btn--ghost" href="#how-we-do">See 5-Step Process <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
      GET INVOLVED
      ============================================================ -->
 <section class="section section--white" id="get-involved" aria-labelledby="involved-title">
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Get Involved</p>
-      <h2 id="involved-title">Help a family stand on its own feet</h2>
-      <p class="lead">We need your help to keep this system going. One small donation could change the lives of people in need.</p>
+      <h2 id="involved-title">What We Want From You?</h2>
+      <p class="lead">Join our movement rooted in dignity, trust, and accountability. Five meaningful ways you can help end poverty, one by one.</p>
     </div>
 
     <div class="involve">
       <article class="involve-card is-featured reveal">
         <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></div>
-        <h3>Donate</h3>
-        <p>For a small donation, you could help change the lives of impoverished families across the globe.</p>
-        <a class="btn btn--primary" href="https://i-care-foundation.org/charity/hewt/donate/?org=HEWT&amp;amount=0" target="_blank" rel="noopener">Donate Now</a>
+        <h3>Fund a Future</h3>
+        <p>Sponsor a micro-entrepreneur or livelihood initiative. Every contribution is fully traceable through our web-based portal, allowing donors to see exactly how their support transforms lives.</p>
+        <a class="btn btn--primary" href="https://i-care-foundation.org/charity/hewt/donate/?org=HEWT&amp;amount=0" target="_blank" rel="noopener">Sponsor a Future</a>
       </article>
       <article class="involve-card reveal reveal-delay-1">
-        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></div>
-        <h3>Sponsor a Family</h3>
-        <p>The money you donate today can help a business get off the ground, and forever change the life of a family in need.</p>
-        <a class="btn btn--ghost" href="https://i-care-foundation.org/charity/hewt/donate/?org=HEWT&amp;amount=0" target="_blank" rel="noopener">Sponsor</a>
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg></div>
+        <h3>Partner for Impact</h3>
+        <p>Collaborate with us as a corporate, institution, or community partner to drive inclusive and sustainable socio-economic development through CSR.</p>
+        <a class="btn btn--ghost" href="mailto:info@hewt.org?subject=Corporate%20Partnership%20with%20HEWT">Partner With Us</a>
       </article>
       <article class="involve-card reveal reveal-delay-2">
-        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
-        <h3>Volunteer</h3>
-        <p>Join our team of passionate volunteers working to bring interest-free finance to deserving families.</p>
-        <a class="btn btn--ghost" href="mailto:info@hewtfoundation.org?subject=Volunteering%20with%20HEWT">Volunteer</a>
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></div>
+        <h3>Share the Mission</h3>
+        <p>Spread awareness about interest-free microfinance and inspire others to join a movement rooted in dignity, trust, and accountability.</p>
+        <a class="btn btn--ghost" href="https://www.facebook.com/hewt.org" target="_blank" rel="noopener">Share Online</a>
       </article>
       <article class="involve-card reveal reveal-delay-3">
-        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg></div>
-        <h3>Partner With Us</h3>
-        <p>Organisations and businesses can work with HEWT to extend our impact across Pakistan and Africa.</p>
-        <a class="btn btn--ghost" href="mailto:info@hewtfoundation.org?subject=Partnership%20with%20HEWT">Get in touch</a>
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
+        <h3>Volunteer Your Expertise</h3>
+        <p>Offer your time, skills, or professional knowledge to strengthen our programs and mentor emerging entrepreneurs.</p>
+        <a class="btn btn--ghost" href="mailto:info@hewt.org?subject=Volunteering%20with%20HEWT">Volunteer</a>
       </article>
+    </div>
+
+    <div class="callout-box reveal" style="text-align:center;margin-top:32px">
+      <p><strong>Advocate Ethical Giving:</strong> Promote models of charity that empower rather than enable dependency — where every contribution creates a lasting ripple effect.</p>
     </div>
 
     <div class="donate-band reveal">
@@ -1071,19 +1669,20 @@ button,input,textarea,select{font:inherit}
     <div class="contact-grid">
       <div class="reveal">
         <ul class="contact-list">
-          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3>Office Address</h3><p>M-1, Mezzanine Floor, EOBI House (formerly Awami Markaz), Shahrah-e-Faisal Rd, Karachi, Sindh 75350</p></div></li>
-          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>Phone</h3><a href="tel:+922134330301">+92 21 34330301</a></div></li>
+          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3>Office Address</h3><p>M-2, Mezzanine Floor, EOBI House, Awami Markaz, Shahrah-e-Faisal Rd, Karachi, Sindh 75350, Pakistan</p></div></li>
+          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>Phone</h3><a href="tel:+923314330301">+92 331 4330301</a> / <a href="tel:+922134330301">+92 21 34330301</a></div></li>
           <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>WhatsApp</h3><a href="https://wa.me/923314330301?text=I%20am%20Interested%20in%20HEWT%20Interest%20Free%20Loan" target="_blank" rel="noopener">+92 331 4330301</a></div></li>
-          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div><h3>Email</h3><a href="mailto:info@hewtfoundation.org">info@hewtfoundation.org</a></div></li>
+          <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div><h3>Email</h3><a href="mailto:info@hewt.org">info@hewt.org</a></div></li>
           <li><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>Working Hours</h3><p>Monday – Friday, 09:00 AM – 05:00 PM</p></div></li>
         </ul>
+
         <div class="map">
           <iframe title="Map showing HEWT Foundation office at EOBI House, Shahrah-e-Faisal, Karachi" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
             src="https://maps.google.com/maps?q=EOBI%20House%2C%20Shahrah-e-Faisal%2C%20Karachi%2075350&amp;z=16&amp;output=embed"></iframe>
         </div>
       </div>
 
-      <!-- Front-end only form: on submit it opens the visitor's email app addressed to info@hewtfoundation.org.
+      <!-- Front-end only form: on submit it opens the visitor's email app addressed to info@hewt.org.
            In WordPress, replace with a Contact Form 7 / WPForms shortcode. -->
       <form class="form reveal reveal-delay-1" id="contact-form" novalidate>
         <h3 style="font-size:1.6rem">Leave your message</h3>
@@ -1133,10 +1732,11 @@ button,input,textarea,select{font:inherit}
       <a class="footer-logo" href="#top"><img src="assets/img/logo.png" alt="HEWT Foundation" width="640" height="261" loading="lazy"></a>
       <p>Our interest-free loan program is designed to help women and families in need of financial assistance, leading them to the path of economic self-sufficiency.</p>
       <div class="socials">
+        <a href="https://hewt.org" target="_blank" rel="noopener" aria-label="HEWT Official Website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></a>
         <a href="https://www.facebook.com/hewt.org" target="_blank" rel="noopener" aria-label="HEWT on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
-        <a href="https://twitter.com/hewt_org" target="_blank" rel="noopener" aria-label="HEWT on X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.3l-7.2 8.2L22.4 21h-6.6l-5.2-6.8L4.7 21H1.4l7.7-8.8L1 3h6.8l4.7 6.2zm-1.2 16h1.8L6.5 4.9H4.6z"/></svg></a>
+        <a href="https://www.instagram.com/hewtorg" target="_blank" rel="noopener" aria-label="HEWT on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
         <a href="https://www.youtube.com/@hewtorg" target="_blank" rel="noopener" aria-label="HEWT on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a>
-        <a href="https://www.linkedin.com/company/hewtorg/" target="_blank" rel="noopener" aria-label="HEWT on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
+        <a href="https://www.linkedin.com/company/hewtorg" target="_blank" rel="noopener" aria-label="HEWT on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
       </div>
     </div>
 
@@ -1144,22 +1744,27 @@ button,input,textarea,select{font:inherit}
       <h3>Quick Links</h3>
       <ul class="footer-links">
         <li><a href="#about">About Us</a></li>
-        <li><a href="#qarz-e-hasna">Qarz-e-Hasna</a></li>
+        <li><a href="#programs">What We Do</a></li>
+        <li><a href="#how-we-do">How We Do</a></li>
+        <li><a href="#network">Regional Network</a></li>
         <li><a href="#why-hewt">Why HEWT</a></li>
-        <li><a href="#stories">Success Stories</a></li>
-        <li><a href="#team">Team</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#donor-video">Explainer Video</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#team">Our Team</a></li>
+        <li><a href="#partners">Our Partners</a></li>
+        <li><a href="#sustainability">Sustainability</a></li>
+        <li><a href="#contact">Contact Us</a></li>
       </ul>
     </div>
 
     <div>
       <h3>Contact</h3>
       <ul class="footer-links">
-        <li><a href="mailto:info@hewtfoundation.org">info@hewtfoundation.org</a></li>
-        <li><a href="tel:+922134330301">+92 21 34330301</a></li>
+        <li><a href="mailto:info@hewt.org">info@hewt.org</a></li>
+        <li><a href="tel:+923314330301">+92 331 4330301</a> / <a href="tel:+922134330301">+92 21 34330301</a></li>
         <li><a href="https://wa.me/923314330301" target="_blank" rel="noopener">WhatsApp: +92 331 4330301</a></li>
         <li>Mon – Fri, 9 AM – 5 PM</li>
-        <li>EOBI House, Shahrah-e-Faisal, Karachi</li>
+        <li>M-2, Mezzanine Floor, EOBI House, Awami Markaz, Karachi, Pakistan</li>
       </ul>
     </div>
 
@@ -1206,7 +1811,14 @@ button,input,textarea,select{font:inherit}
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- Data: YouTube success stories (from the old Success Stories page) ---------- */
+  /* 5 Featured Stories from Profile 2026-27 (Page 17) + Full Archive */
   var VIDEOS = [
+    ['_MklSTE8F4w', 'Ajmal', 'Peshawar (Taxi business · PKR 24,000 loan)'],
+    ['1alBypseGoo', 'Salma', 'Lahore (Tailoring business)'],
+    ['tHnmCgeVGmw', 'Zahida Parveen', 'Vegetable business after losing husband'],
+    ['2mQ0gqFFXjk', 'Meena Kashi', 'Resilient village woman'],
+    ['l0cwQcDwi_I', 'Ganga Ram', 'Tharparkar, Sindh'],
+    ['Laz4JGbNSm8', 'Farman Akbar', 'Chitral, Pakistan'],
     ['OXaLl8DXe1o', 'Zaina', 'Kalash, Pakistan'],
     ['eCg_7kSPkBI', 'Zaibunisa', 'Danyore, Pakistan'],
     ['diX1NjSC3oI', 'Kashif Hussain', 'Danyore, Pakistan'],
@@ -1214,7 +1826,6 @@ button,input,textarea,select{font:inherit}
     ['T6IJJurVfaA', 'Shahnaz', 'Sarai Kharbooza, Pakistan'],
     ['R_3q8zttb_w', 'Tatheer Zehra', 'Kehwra, Pakistan'],
     ['xTplZN5Usa0', 'Sherbaz', 'Danyore, Pakistan'],
-    ['Laz4JGbNSm8', 'Farman Akbar', 'Chitral, Pakistan'],
     ['Z6JydJJq7MQ', 'Mariam', 'Peshawar, Pakistan'],
     ['M4Ao1gGL_KY', 'Mansoor Ahmed', 'Sarai Kharbooza, Pakistan'],
     ['SOQStBZBeZA', 'Nazia', 'Tharparkar, Pakistan'],
@@ -1223,14 +1834,9 @@ button,input,textarea,select{font:inherit}
     ['rR9UIyEYX6w', 'Siyasat', 'Swat, Pakistan'],
     ['GoQpeIN-G4Q', 'Baspara', 'Peshawar, Pakistan'],
     ['zrnbuvW1Ido', 'Savita', 'Diplo, Tharparkar, Pakistan'],
-    ['8oJEaVb-Acc', '3 Village Women', 'Diplo, Tharparkar, Pakistan'],
-    ['5WXW2I_Lxts', 'Success Story', 'Booni, Chitral, Pakistan'],
-    ['LPxUQwHyfsU', 'Success Story', 'Karachi, Pakistan'],
-    ['BXHyftEQVwE', 'Success Story', 'Islamabad, Pakistan'],
-    ['Zdl6XrBtBdg', 'Success Story', 'Peshawar, Pakistan']
+    ['8oJEaVb-Acc', '3 Village Women', 'Diplo, Tharparkar, Pakistan']
   ];
-  var VISIBLE = 6;
-
+  var VISIBLE = 5;
   /* ---------- Render video cards (lightweight: thumbnail first, iframe on click) ---------- */
   var grid = document.getElementById('videos');
   VIDEOS.forEach(function (v, i) {
@@ -1389,8 +1995,8 @@ button,input,textarea,select{font:inherit}
     if (ok.indexOf(false) > -1) { form.querySelector('.invalid input, .invalid textarea').focus(); return; }
     var subject = f.subject.value.trim() || 'Message from hewtfoundation.org';
     var bodyTxt = 'Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + (f.phone.value.trim() || '-') + '\n\n' + msg;
-    window.location.href = 'mailto:info@hewtfoundation.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyTxt);
-    status.textContent = 'Thank you, ' + name + '! Your email app should open with your message to info@hewtfoundation.org.';
+    window.location.href = 'mailto:info@hewt.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyTxt);
+    status.textContent = 'Thank you, ' + name + '! Your email app should open with your message to info@hewt.org.';
     status.classList.add('show');
     form.reset();
   });
