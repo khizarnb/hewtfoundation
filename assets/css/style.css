@@ -348,29 +348,29 @@ button,input,textarea,select{font:inherit}
    ============================================================ */
 .qh-intro{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
 .qh-intro .highlight{background:#fff;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow);border-top:5px solid var(--orange)}
-.compare{margin-top:72px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.compare{margin-top:40px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line)}
 .compare-head,.compare-row{display:grid;grid-template-columns:1fr 1fr}
-.compare-head div{padding:20px 28px;font-family:var(--font-head);font-size:1.35rem;font-weight:600}
-.compare-head div:first-child{background:var(--brown);color:#fff}
+.compare-head div{padding:20px 28px;font-family:var(--font-head);font-size:1.35rem;font-weight:700}
+.compare-head div:first-child{background:var(--brown-700);color:#fff}
 .compare-head div:last-child{background:#EFE4D8;color:var(--brown-700)}
 .compare-row div{padding:22px 28px;border-top:1px solid var(--line)}
 .compare-row div:first-child{background:#FFFBF6;border-right:1px solid var(--line)}
-.compare-row strong{display:block;color:var(--brown-700);margin-bottom:.25rem}
-.compare-row p{margin:0;color:var(--muted);font-size:.98rem}
+.compare-row strong{display:block;color:var(--brown-700);font-size:1.05rem;margin-bottom:.35rem;font-family:var(--font-body)}
+.compare-row p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.6}
 .features{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:40px 0}
-.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);padding:22px;display:flex;flex-direction:column;gap:12px;transition:border-color .25s,transform .25s}
-.feature:hover{border-color:var(--orange);transform:translateY(-3px)}
-.feature .icon{color:var(--orange-600);width:30px;height:30px}
-.feature h3{font-family:var(--font-body);font-size:1rem;font-weight:700;margin:0;color:var(--ink)}
+.feature{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 4px 14px -6px rgba(94,44,18,.1);transition:border-color .25s,transform .25s,box-shadow .25s}
+.feature:hover{border-color:var(--orange);transform:translateY(-3px);box-shadow:var(--shadow)}
+.feature .icon{color:var(--orange-600);width:32px;height:32px;flex-shrink:0}
+.feature h3{font-family:var(--font-body);font-size:.98rem;font-weight:700;margin:0;color:var(--brown-700);line-height:1.35}
 @media (max-width:1000px){.features{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.qh-intro{grid-template-columns:1fr;gap:32px}}
 @media (max-width:640px){
   .compare-head{display:none}
   .compare-row{grid-template-columns:1fr}
   .compare-row div:first-child{border-right:0}
-  .compare-row div::before{display:block;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.3rem}
+  .compare-row div::before{display:block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem}
   .compare-row div:first-child::before{content:"Qarz-e-Hasna";color:var(--orange-600)}
-  .compare-row div:last-child::before{content:"Micro Finance";color:var(--muted)}
+  .compare-row div:last-child::before{content:"Micro Finance";color:var(--brown-700)}
   .features{grid-template-columns:1fr}
 }
 
