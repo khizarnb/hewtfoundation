@@ -89,12 +89,16 @@
 
 /* Dual Location Contact */
 .offices-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:28px}
-.office-card{background:#fff;border-radius:var(--radius);padding:24px;box-shadow:0 4px 14px -10px rgba(94,44,18,.4);border-left:4px solid var(--orange)}
-.office-card h3{font-family:var(--font-body);font-size:1.1rem;color:var(--brown-700);margin:0 0 12px;font-weight:700;display:flex;align-items:center;gap:8px}
-.office-card p,.office-card a{margin:0 0 8px;font-size:.95rem;color:var(--ink);display:block;text-decoration:none}
+.office-card{background:#fff;border-radius:var(--radius);padding:24px;box-shadow:0 4px 14px -10px rgba(94,44,18,.4);border-left:4px solid var(--orange);text-align:left}
+.office-card h3{font-family:var(--font-body);font-size:1.1rem;color:var(--brown-700);margin:0 0 12px;font-weight:700;display:flex;align-items:center;gap:8px;text-align:left;justify-content:flex-start}
+.office-card p,.office-card a{margin:0 0 8px;font-size:.95rem;color:var(--ink);display:block;text-decoration:none;text-align:left}
 .office-card a:hover{color:var(--orange-600)}
-.office-card small{color:var(--muted);font-weight:600}
-@media (max-width:700px){.offices-grid{grid-template-columns:1fr}}
+.office-card small{color:var(--muted);font-weight:600;display:block;text-align:left}
+@media (max-width:700px){
+  .offices-grid{grid-template-columns:1fr}
+  .office-card{text-align:left!important;padding:20px}
+  .office-card h3,.office-card p,.office-card a,.office-card small{text-align:left!important;justify-content:flex-start!important}
+}
 
 /* ============================================================
    1. DESIGN TOKENS — colours taken from the HEWT logo
