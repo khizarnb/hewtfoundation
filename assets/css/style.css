@@ -274,13 +274,23 @@ button,input,textarea,select{font:inherit}
    5. IMPACT STATS
    ============================================================ */
 .stats{background:var(--brown);color:#fff;position:relative;overflow:hidden}
-.stats::after{content:"";position:absolute;inset:0;background:url("assets/img/hero-hands.jpg") center/cover;opacity:.12;mix-blend-mode:luminosity}
+.stats::after{content:"";position:absolute;inset:0;background:url("assets/img/hero-hands.jpg") center/cover;opacity:.12;mix-blend-mode:luminosity;pointer-events:none}
 .stats .container{position:relative;z-index:1}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:64px 0}
-.stat{text-align:center;padding:10px}
-.stat-num{font-family:var(--font-head);font-size:clamp(2.4rem,5vw,3.5rem);font-weight:700;color:var(--sun);line-height:1;display:block;margin-bottom:.4rem}
-.stat-label{font-weight:600;color:#FDEBDD;font-size:1rem}
-@media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:36px 16px;padding:52px 0}}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:60px 0;align-items:flex-start}
+.stat{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:8px 10px}
+.stat strong,.stat .stat-num{font-family:var(--font-head);font-size:clamp(1.8rem,3.6vw,3.2rem);font-weight:700;color:var(--sun);line-height:1.15;display:block;margin:0 0 8px 0;letter-spacing:-.01em}
+.stat span,.stat .stat-label{font-family:var(--font-body);font-weight:600;color:#FDEBDD;font-size:1rem;line-height:1.35;display:block;margin:0}
+@media (max-width:760px){
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:28px 12px;padding:42px 0}
+  .stat{padding:4px 4px}
+  .stat strong,.stat .stat-num{font-size:clamp(1.15rem,4.6vw,1.7rem);margin-bottom:6px;word-break:normal}
+  .stat span,.stat .stat-label{font-size:.85rem;line-height:1.3}
+}
+@media (max-width:380px){
+  .stats-grid{gap:22px 6px;padding:32px 0}
+  .stat strong,.stat .stat-num{font-size:1.1rem}
+  .stat span,.stat .stat-label{font-size:.78rem}
+}
 
 /* ============================================================
    6. ABOUT

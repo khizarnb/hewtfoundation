@@ -144,6 +144,23 @@
     }
   }
 
+  // Observe counters outside of .reveal containers
+  document.querySelectorAll('[data-count]').forEach(function (el) {
+    if (el.closest('.reveal')) return;
+    if ('IntersectionObserver' in window) {
+      var countObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          animateCount(e.target);
+          countObserver.unobserve(e.target);
+        });
+      }, { threshold: 0.1 });
+      countObserver.observe(el);
+    } else {
+      animateCount(el);
+    }
+  });
+
   /* ---------- YouTube Success Stories Data ---------- */
   var VIDEOS = [
     ['_MklSTE8F4w', 'Ajmal', 'Peshawar (Taxi business · PKR 24,000 loan)'],
