@@ -653,3 +653,30 @@ button,input,textarea,select{font:inherit}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* ============================================================
+   22. INFOGRAPHIC & SPLIT FEATURE CARDS (Eligibility & Anchor Person)
+   ============================================================ */
+.info-split-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;padding:36px;margin-top:28px}
+.info-split-card.is-reversed{grid-template-columns:1fr 1.2fr}
+.info-split-media{border-radius:var(--radius-sm);overflow:hidden;box-shadow:var(--shadow);background:var(--sand);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;padding:12px}
+.info-split-media img{width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:var(--radius-sm);display:block}
+.badge-tag{display:inline-flex;align-items:center;gap:6px;background:var(--sand);color:var(--brown-700);font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:5px 14px;border-radius:999px;margin-bottom:12px}
+.badge-tag--orange{background:#fdf3ea;color:var(--orange-600);border:1px solid #fed7aa}
+.checklist-box{list-style:none;padding:0;margin:18px 0;display:grid;gap:14px}
+.checklist-box li{display:flex;align-items:flex-start;gap:12px;font-size:.95rem;line-height:1.5;color:var(--ink)}
+.checklist-box li svg{width:20px;height:20px;flex-shrink:0;color:var(--orange-600);margin-top:2px}
+.checklist-box li strong{color:var(--brown-700)}
+.priority-callout{background:#fdf8f4;border-left:4px solid var(--orange-600);padding:18px 22px;border-radius:0 var(--radius-sm) var(--radius-sm) 0;margin:22px 0}
+.priority-callout h4{margin:0 0 6px;color:var(--brown-700);font-size:1.05rem;display:flex;align-items:center;gap:8px}
+.priority-callout h4 svg{width:20px;height:20px;color:var(--orange-600);flex-shrink:0}
+.priority-callout p{margin:0;color:var(--ink);font-size:.92rem;line-height:1.55}
+
+@media (max-width:960px){
+  .info-split-card,.info-split-card.is-reversed{grid-template-columns:1fr;padding:24px;gap:28px}
+  .info-split-media img{max-height:460px}
+}
+@media (max-width:640px){
+  .info-split-card{padding:20px}
+  .info-split-media img{max-height:380px}
+}
