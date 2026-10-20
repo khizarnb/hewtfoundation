@@ -738,3 +738,107 @@ button,input,textarea,select{font:inherit}
   border: 1px solid #f8b4b4;
   display: block;
 }
+
+/* About Page Introduction & Mission/Vision (from Official Profile) */
+.intro-mosaic {
+  max-width: 1040px;
+  margin: 0 auto 36px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  border: 1px solid var(--line);
+}
+.intro-mosaic img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  max-height: 480px;
+}
+.intro-content-wrap {
+  max-width: 1040px;
+  margin: 0 auto 44px;
+}
+.intro-content-wrap h2 {
+  font-family: var(--font-body);
+  font-size: clamp(2.2rem, 3.8vw, 3rem);
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+.intro-box {
+  background: #ffffff;
+  border-left: 5px solid var(--orange);
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 30px 34px;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.intro-box p {
+  font-size: 1.06rem;
+  line-height: 1.8;
+  color: var(--ink);
+  margin: 0;
+}
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+.mv-card {
+  background: #ffffff;
+  padding: 32px 30px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.mv-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+.mv-card--mission {
+  border-top: 5px solid var(--orange);
+}
+.mv-card--vision {
+  border-top: 5px solid var(--brown);
+}
+.mv-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.mv-card-header h3 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--brown-700);
+  margin: 0;
+}
+.mv-card p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--ink);
+  margin: 0;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  .intro-box {
+    padding: 22px 20px;
+  }
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .mv-card {
+    padding: 24px 20px;
+  }
+}
+
