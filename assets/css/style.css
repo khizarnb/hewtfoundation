@@ -524,15 +524,29 @@ button,input,textarea,select{font:inherit}
 
 /* Modern Team Cards (team.html) */
 .team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:28px;margin-top:36px}
-.team-card{background:#fff;border-radius:var(--radius);padding:32px 24px;box-shadow:var(--shadow);text-align:center;display:flex;flex-direction:column;align-items:center;border-top:4px solid var(--sun);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.team-grid--4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:36px}
+.team-grid--3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.team-card{background:#fff;border-radius:var(--radius);padding:30px 22px;box-shadow:var(--shadow);text-align:center;display:flex;flex-direction:column;align-items:center;border-top:4px solid var(--sun);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
 .team-card:hover{transform:translateY(-5px);border-color:var(--orange);box-shadow:var(--shadow-lg)}
 .team-card .member-avatar{width:110px;height:110px;border-radius:50%;overflow:hidden;margin:0 auto 18px;border:3px solid var(--sand);box-shadow:0 4px 12px rgba(94,44,18,.12);flex-shrink:0}
 .team-card .member-avatar img{width:100%;height:100%;object-fit:cover;display:block}
 .team-info{display:flex;flex-direction:column;flex:1;width:100%}
-.team-info h3{font-family:var(--font-body);font-size:1.15rem;font-weight:700;color:var(--brown-700);margin:0 0 4px}
-.team-info .role{font-size:.88rem;font-weight:700;color:var(--orange-600);text-transform:uppercase;letter-spacing:.05em;margin:0 0 12px}
-.team-info .bio{font-size:.92rem;line-height:1.5;color:var(--muted);margin:0;flex:1}
-@media (max-width:640px){.team-grid{grid-template-columns:1fr;gap:20px}}
+.team-info h3{font-family:var(--font-body);font-size:1.15rem;font-weight:700;color:var(--brown-700);margin:0 0 6px}
+.team-info .role{font-size:.80rem;font-weight:700;color:var(--orange-600);text-transform:uppercase;letter-spacing:.04em;line-height:1.35;margin:0 0 12px}
+.team-info .bio{font-size:.88rem;line-height:1.55;color:var(--muted);margin:0;flex:1}
+
+@media (max-width:1100px){
+  .team-grid--4{grid-template-columns:repeat(2,1fr);gap:22px}
+}
+@media (max-width:960px){
+  .team-grid--3{grid-template-columns:repeat(2,1fr);gap:22px}
+}
+@media (max-width:640px){
+  .team-grid{grid-template-columns:1fr;gap:20px}
+  .team-grid--4{grid-template-columns:1fr;gap:20px}
+  .team-grid--3{grid-template-columns:1fr;gap:20px}
+  .team-card{padding:26px 20px}
+}
 
 /* ============================================================
    14. GET INVOLVED
