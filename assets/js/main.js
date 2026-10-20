@@ -459,7 +459,7 @@
       })
       .catch(function (error) {
         if (statusEl) {
-          statusEl.textContent = 'Oops! ' + (error.message || 'Unable to submit right now. Please email us at info@hewtfoundation.org or call +92 331-4330301.');
+          statusEl.textContent = 'Oops! ' + (error.message || 'Unable to submit right now. Please email us at info@hewt.org or call +92 331-4330301.');
           statusEl.className = 'form-status error show';
         }
       })
