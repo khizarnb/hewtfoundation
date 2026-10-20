@@ -199,7 +199,9 @@
 
         <!-- Contact Form -->
         <div class="contact-form-wrap reveal">
-          <form class="contact-form" id="contact-form" novalidate>
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/mdeavbgv" method="POST" novalidate>
+            <input type="hidden" name="_subject" id="formspree-subject" value="New Inquiry via hewtfoundation.org">
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
             <div class="field">
               <label for="cf-name">Your Full Name <span aria-hidden="true">*</span></label>
               <input type="text" id="cf-name" name="name" required placeholder="Your Full Name" autocomplete="name">
@@ -221,10 +223,12 @@
               <label for="cf-subject">Subject</label>
               <select id="cf-subject" name="subject">
                 <option value="General Inquiry">General Inquiry</option>
+                <option value="Become an Anchor Person (AP)">Become an Anchor Person (AP)</option>
+                <option value="Micro-Loan Application Information">Micro-Loan Application Information</option>
                 <option value="Donor &amp; Sponsorship Question">Donor &amp; Sponsorship Question</option>
                 <option value="Corporate CSR Partnership">Corporate CSR Partnership</option>
-                <option value="Micro-Loan Application Information">Micro-Loan Application Information</option>
                 <option value="Volunteer Opportunity">Volunteer Opportunity</option>
+                <option value="In-Kind Tools &amp; Equipment Donation">In-Kind Tools &amp; Equipment Donation</option>
               </select>
             </div>
 
@@ -234,8 +238,8 @@
               <p class="err" id="cf-message-err">Please enter your message.</p>
             </div>
 
-            <button type="submit" class="btn btn--primary" style="width:100%">
-              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Send Message to HEWT
+            <button type="submit" class="btn btn--primary" id="cf-submit-btn" style="width:100%">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span id="cf-btn-text">Send Message to HEWT</span>
             </button>
             <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
           </form>
@@ -289,7 +293,7 @@
         <li>Landline: <a href="tel:02134330301">021-34330301</a></li>
         <li><a href="mailto:info@hewtfoundation.org">info@hewtfoundation.org</a></li>
         <li>EOBI House, Awami Markaz, Karachi</li>
-        <li><a class="btn btn--primary" style="margin-top:10px;padding:.5rem 1.1rem;font-size:.9rem" href="get-involved">Get Involved</a></li>
+        <li><a class="btn btn--primary" style="margin-top:10px;padding:.5rem 1.1rem;font-size:.9rem;color:#000000 !important;font-weight:700" href="get-involved">Get Involved</a></li>
       </ul>
     </div>
   </div>

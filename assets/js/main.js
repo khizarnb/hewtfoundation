@@ -350,57 +350,127 @@
     updateCalculator();
   }
 
-  /* ---------- Contact Form Handler (Opens email app to info@hewtfoundation.org) ---------- */
-  var contactForm = document.getElementById('contact-form');
-  var formStatus = document.getElementById('form-status');
+  /* ---------- Universal Formspree Submission Handler (https://formspree.io/f/mdeavbgv) ---------- */
   var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-  function validateField(id, isOk) {
-    var input = document.getElementById(id);
-    if (!input) return isOk;
-    var field = input.closest('.field');
-    if (field) field.classList.toggle('invalid', !isOk);
-    input.setAttribute('aria-invalid', String(!isOk));
-    if (!isOk) {
-      input.setAttribute('aria-describedby', id + '-err');
-    } else {
-      input.removeAttribute('aria-describedby');
+  // Auto-select subject from URL query parameters (e.g. ?subject=anchor-person)
+  var urlParams = new URLSearchParams(window.location.search);
+  var subjectParam = urlParams.get('subject');
+  if (subjectParam) {
+    var subjectSelect = document.getElementById('cf-subject') || document.getElementById('inv-interest');
+    if (subjectSelect) {
+      var paramLower = subjectParam.toLowerCase();
+      for (var i = 0; i < subjectSelect.options.length; i++) {
+        var optVal = subjectSelect.options[i].value.toLowerCase();
+        if (
+          (paramLower.indexOf('anchor') !== -1 && optVal.indexOf('anchor') !== -1) ||
+          (paramLower.indexOf('loan') !== -1 && optVal.indexOf('loan') !== -1) ||
+          (paramLower.indexOf('partner') !== -1 && optVal.indexOf('partner') !== -1) ||
+          (paramLower.indexOf('volunteer') !== -1 && optVal.indexOf('volunteer') !== -1) ||
+          (paramLower.indexOf('inkind') !== -1 && optVal.indexOf('kind') !== -1) ||
+          (paramLower.indexOf('donor') !== -1 && optVal.indexOf('donor') !== -1)
+        ) {
+          subjectSelect.selectedIndex = i;
+          break;
+        }
+      }
     }
+  }
+
+  function validateField(inputEl, isOk) {
+    if (!inputEl) return isOk;
+    var field = inputEl.closest('.field');
+    if (field) field.classList.toggle('invalid', !isOk);
+    inputEl.setAttribute('aria-invalid', String(!isOk));
     return isOk;
   }
 
-  if (contactForm) {
-    contactForm.addEventListener('submit', function (e) {
+  // Setup Formspree submission for any form with action="https://formspree.io/f/mdeavbgv"
+  var formspreeForms = document.querySelectorAll('form[action*="formspree.io"]');
+  formspreeForms.forEach(function (form) {
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var f = contactForm.elements;
-      var name = f.name ? f.name.value.trim() : '';
-      var email = f.email ? f.email.value.trim() : '';
-      var phone = f.phone ? f.phone.value.trim() : '';
-      var subjectField = f.subject ? f.subject.value.trim() : '';
-      var message = f.message ? f.message.value.trim() : '';
 
-      var isNameValid = validateField('cf-name', !!name);
-      var isEmailValid = validateField('cf-email', emailRegex.test(email));
-      var isMessageValid = validateField('cf-message', !!message);
+      var nameInput = form.querySelector('input[name="name"]');
+      var emailInput = form.querySelector('input[name="email"]');
+      var phoneInput = form.querySelector('input[name="phone"]');
+      var messageInput = form.querySelector('textarea[name="message"]');
+      var statusEl = form.querySelector('.form-status');
+      var submitBtn = form.querySelector('button[type="submit"]');
 
-      if (!isNameValid || !isEmailValid || !isMessageValid) {
-        var firstInvalid = contactForm.querySelector('.invalid input, .invalid textarea');
+      var name = nameInput ? nameInput.value.trim() : '';
+      var email = emailInput ? emailInput.value.trim() : '';
+      var phone = phoneInput ? phoneInput.value.trim() : '';
+      var message = messageInput ? messageInput.value.trim() : '';
+
+      var isNameValid = validateField(nameInput, !!name);
+      var isEmailValid = validateField(emailInput, emailRegex.test(email));
+      var isPhoneValid = true;
+      if (phoneInput && phoneInput.hasAttribute('required')) {
+        isPhoneValid = validateField(phoneInput, !!phone);
+      }
+      var isMessageValid = validateField(messageInput, !!message);
+
+      if (!isNameValid || !isEmailValid || !isPhoneValid || !isMessageValid) {
+        var firstInvalid = form.querySelector('.invalid input, .invalid textarea');
         if (firstInvalid) firstInvalid.focus();
         return;
       }
 
-      var subject = subjectField || 'Inquiry from ' + name + ' via hewtfoundation.org';
-      var body = 'Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + (phone || 'Not provided') + '\n\nMessage:\n' + message;
-
-      window.location.href = 'mailto:info@hewtfoundation.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-
-      if (formStatus) {
-        formStatus.textContent = 'Thank you, ' + name + '! Your email client will open to send your message to info@hewtfoundation.org.';
-        formStatus.classList.add('show');
+      var origBtnContent = submitBtn ? submitBtn.innerHTML : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<svg class="icon" aria-hidden="true" style="animation:spin 1s linear infinite" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="32" stroke-linecap="round"/></svg> Submitting to HEWT...';
       }
-      contactForm.reset();
+
+      if (statusEl) {
+        statusEl.textContent = '';
+        statusEl.className = 'form-status';
+      }
+
+      var formData = new FormData(form);
+
+      fetch(form.action, {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      })
+      .then(function (response) {
+        if (response.ok) {
+          return response.json();
+        } else {
+          return response.json().then(function (data) {
+            var err = 'There was a problem submitting your form.';
+            if (data && data.errors) {
+              err = data.errors.map(function (e) { return e.message; }).join(', ');
+            }
+            throw new Error(err);
+          });
+        }
+      })
+      .then(function () {
+        if (statusEl) {
+          statusEl.textContent = 'Thank you, ' + (name || 'Friend') + '! Your submission has been received successfully by HEWT Foundation. Our team will contact you shortly.';
+          statusEl.className = 'form-status success show';
+        }
+        form.reset();
+      })
+      .catch(function (error) {
+        if (statusEl) {
+          statusEl.textContent = 'Oops! ' + (error.message || 'Unable to submit right now. Please email us at info@hewtfoundation.org or call +92 331-4330301.');
+          statusEl.className = 'form-status error show';
+        }
+      })
+      .finally(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = origBtnContent;
+        }
+      });
     });
-  }
+  });
 
   /* ---------- Newsletter Subscription ---------- */
   var newsletter = document.getElementById('newsletter');

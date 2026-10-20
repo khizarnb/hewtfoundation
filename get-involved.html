@@ -162,7 +162,7 @@
           <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
           <h3>Partner With Us</h3>
           <p>Align your CSR strategy with sustainable economic empowerment. We work with corporations, family offices, and institutions to co-create high-impact livelihood programs.</p>
-          <a class="btn btn--ghost" href="mailto:info@hewtfoundation.org?subject=Corporate%20Partnership%20with%20HEWT">Partner With Us</a>
+          <a class="btn btn--ghost" href="contact?subject=partner">Partner With Us</a>
         </article>
 
         <article class="involve-card reveal">
@@ -176,14 +176,14 @@
           <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg></div>
           <h3>Volunteer Your Skills</h3>
           <p>Offer training, mentorship, or operational expertise to emerging micro-enterprises. Your professional skills can unlock new growth avenues for small business owners.</p>
-          <a class="btn btn--ghost" href="mailto:info@hewtfoundation.org?subject=Volunteering%20with%20HEWT">Volunteer</a>
+          <a class="btn btn--ghost" href="contact?subject=volunteer">Volunteer</a>
         </article>
 
         <article class="involve-card reveal" id="inkind">
           <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg></div>
           <h3>In-Kind Tools &amp; Equipment</h3>
           <p>Contribute sewing machines, commercial kitchen tools, agricultural equipment, or workshop machinery directly to vetted entrepreneurs to jumpstart their business.</p>
-          <a class="btn btn--ghost" href="mailto:info@hewtfoundation.org?subject=In-Kind%20Tool%20Donation">Donate Tools</a>
+          <a class="btn btn--ghost" href="contact?subject=inkind">Donate Tools</a>
         </article>
 
         <article class="involve-card reveal" id="anchor-person-card">
@@ -268,7 +268,7 @@
           </ul>
 
           <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px">
-            <a class="btn btn--primary" href="mailto:info@hewtfoundation.org?subject=Application%20to%20Become%20a%20HEWT%20Anchor%20Person%20(AP)">Apply to Become an AP &rarr;</a>
+            <a class="btn btn--primary" href="contact?subject=anchor-person">Apply to Become an AP &rarr;</a>
             <a class="btn btn--ghost" href="tel:+923314330301">Call Field Desk: +92 331-4330301</a>
           </div>
         </div>
@@ -349,6 +349,71 @@
       </div>
     </div>
   </section>
+
+  <!-- Quick Application & Get Involved Form Section -->
+  <section class="section section--sand" id="apply-form">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Direct Application &amp; Inquiries</p>
+        <h2>Apply or Get Involved with HEWT</h2>
+        <p class="lead">Submit your details below to apply as an Anchor Person, inquire about micro-loans, partner with us, or volunteer. All submissions are processed directly by our Pakistan field desk.</p>
+      </div>
+
+      <div class="contact-form-wrap reveal" style="max-width:760px;margin:0 auto;background:#fff;padding:36px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)">
+        <form class="contact-form" id="involvement-form" action="https://formspree.io/f/mdeavbgv" method="POST" novalidate>
+          <input type="hidden" name="_subject" id="involvement-formspree-subject" value="New Application / Inquiry from Get Involved Page">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="field">
+            <label for="inv-name">Your Full Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="inv-name" name="name" required placeholder="Your Full Name" autocomplete="name">
+            <p class="err" id="inv-name-err">Please enter your name.</p>
+          </div>
+
+          <div class="field">
+            <label for="inv-email">Your Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="inv-email" name="email" required placeholder="yourname@gmail.com" autocomplete="email">
+            <p class="err" id="inv-email-err">Please enter a valid email address.</p>
+          </div>
+
+          <div class="field">
+            <label for="inv-phone">Phone / WhatsApp Number <span aria-hidden="true">*</span></label>
+            <input type="tel" id="inv-phone" name="phone" required placeholder="0331 1234567" autocomplete="tel">
+            <p class="err" id="inv-phone-err">Please enter your phone number.</p>
+          </div>
+
+          <div class="field">
+            <label for="inv-interest">How Would You Like to Get Involved? <span aria-hidden="true">*</span></label>
+            <select id="inv-interest" name="subject">
+              <option value="Become an Anchor Person (AP)">Become a HEWT Anchor Person (AP)</option>
+              <option value="Micro-Loan Application Information">Apply for / Inquire about Qarz-e-Hasna Micro-Loan</option>
+              <option value="Corporate CSR Partnership">Corporate CSR / Institutional Partnership</option>
+              <option value="Volunteer Opportunity">Volunteer Skills &amp; Mentorship</option>
+              <option value="In-Kind Tools &amp; Equipment Donation">Donate Tools &amp; Equipment (In-Kind)</option>
+              <option value="Sponsor a Beneficiary / Donor Question">Sponsor a Future / Donor Inquiry</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="inv-location">Your City / District / Union Council</label>
+            <input type="text" id="inv-location" name="location" placeholder="e.g. Karachi, Thatta, Peshawar, Lahore">
+          </div>
+
+          <div class="field">
+            <label for="inv-message">Your Message or Business / Background Details <span aria-hidden="true">*</span></label>
+            <textarea id="inv-message" name="message" rows="4" required placeholder="Tell us briefly about your community standing, business proposal, or partnership idea..."></textarea>
+            <p class="err" id="inv-message-err">Please enter your details.</p>
+          </div>
+
+          <button type="submit" class="btn btn--primary" id="inv-submit-btn" style="width:100%">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span id="inv-btn-text">Submit Application to HEWT</span>
+          </button>
+          <div class="form-status" id="inv-form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer" role="contentinfo">
@@ -395,7 +460,7 @@
         <li>Landline: <a href="tel:02134330301">021-34330301</a></li>
         <li><a href="mailto:info@hewtfoundation.org">info@hewtfoundation.org</a></li>
         <li>EOBI House, Awami Markaz, Karachi</li>
-        <li><a class="btn btn--primary" style="margin-top:10px;padding:.5rem 1.1rem;font-size:.9rem" href="get-involved">Get Involved</a></li>
+        <li><a class="btn btn--primary" style="margin-top:10px;padding:.5rem 1.1rem;font-size:.9rem;color:#000000 !important;font-weight:700" href="get-involved">Get Involved</a></li>
       </ul>
     </div>
   </div>

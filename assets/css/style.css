@@ -680,3 +680,32 @@ button,input,textarea,select{font:inherit}
   .info-split-card{padding:20px}
   .info-split-media img{max-height:380px}
 }
+
+
+/* Footer Get Involved button - black text */
+.site-footer .btn,
+.site-footer a.btn,
+.site-footer .btn--primary,
+.site-footer a.btn--primary {
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+.site-footer .btn:hover,
+.site-footer a.btn:hover,
+.site-footer .btn--primary:hover,
+.site-footer a.btn--primary:hover {
+  color: #000000 !important;
+}
+
+.form-status.success {
+  background: #EAF6E7;
+  color: #235B1A;
+  border: 1px solid #bbf7d0;
+  display: block;
+}
+.form-status.error {
+  background: #fde8e8;
+  color: #9b1c1c;
+  border: 1px solid #f8b4b4;
+  display: block;
+}
