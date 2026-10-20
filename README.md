@@ -17,7 +17,7 @@ Live URL: https://hewtfoundation.vercel.app
 - `video.html` — Donor Presentation Video (HTML5 Player)
 - `partners.html` — 8 Institutional Partner Organizations & Sustainability Pillars
 - `get-involved.html` — "What We Want From You?" & Loan Application Guide
-- `contact.html` — Pakistan Head Office & Contact Details
+- `contact.html` — Head Office & Contact Details
 - `assets/`
   - `css/style.css` — Shared responsive stylesheet
   - `js/main.js` — Navigation, calculator, modal lightbox, and form handlers
