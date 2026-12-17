@@ -303,7 +303,7 @@ button,input,textarea,select{font:inherit}
    5. IMPACT STATS
    ============================================================ */
 .stats{background:var(--brown);color:#fff;position:relative;overflow:hidden}
-.stats::after{content:"";position:absolute;inset:0;background:url("assets/img/hero-hands.jpg") center/cover;opacity:.12;mix-blend-mode:luminosity;pointer-events:none}
+.stats::after{content:"";position:absolute;inset:0;background:url("../img/hero-hands.jpg") center/cover;opacity:.12;mix-blend-mode:luminosity;pointer-events:none}
 .stats .container{position:relative;z-index:1}
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:56px 0;align-items:flex-start}
 .stat{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:4px 6px}
@@ -591,7 +591,7 @@ button,input,textarea,select{font:inherit}
 .involve-card.is-featured p{color:#FDEBDD}
 .involve-card .btn{align-self:flex-start;padding:.7rem 1.2rem;font-size:.95rem;margin-top:auto}
 .donate-band{margin-top:64px;border-radius:28px;overflow:hidden;position:relative;color:#fff;display:grid;grid-template-columns:1.2fr 1fr;min-height:320px}
-.donate-band::before{content:"";position:absolute;inset:0;background:url("assets/img/EVOLVE.webp") center/cover}
+.donate-band::before{content:"";position:absolute;inset:0;background:url("../img/EVOLVE.webp") center/cover}
 .donate-band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(94,44,18,.96) 0%,rgba(94,44,18,.85) 45%,rgba(94,44,18,.15) 100%)}
 .donate-band > div{position:relative;z-index:1;padding:48px}
 .donate-band h2{color:#fff}
